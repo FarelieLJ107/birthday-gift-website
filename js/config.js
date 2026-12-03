@@ -16,16 +16,16 @@
 window.BIRTHDAY_CONFIG = {
   /* ---------- Orang-orang ---------- */
   partner: {
-    name: "Aurelia",            // nama lengkap / panggilan utama
-    nickname: "Lia",            // panggilan sayang (dipakai di beberapa tempat)
+    name: "Dyah Nuriah Kusumawati", // nama lengkap
+    nickname: "Kestin",         // nama panggilan (dipakai di sebagian besar tempat)
     photo: "assets/images/profile.svg"
   },
   sender: {
-    name: "Rafi"                // nama kamu (pengirim)
+    name: "Farelie"             // nama kamu (pengirim)
   },
 
   /* ---------- Tanggal penting ---------- */
-  birthday: "1999-11-12",       // tanggal lahir — tahun dipakai untuk menghitung umur
+  birthday: "1999-12-17",       // tanggal lahir — tahun dipakai untuk menghitung umur
   showAge: true,                // tampilkan "menuju 27" di dashboard
   firstMet: "2023-02-14",       // tanggal pertama bertemu / jadian
 
@@ -238,7 +238,7 @@ window.BIRTHDAY_CONFIG = {
     title: "Surat Khusus Untukmu",
     subtitle: "Disegel dengan cinta, hanya untuk dibuka olehmu.",
     button: "Buka Suratku",
-    greeting: "Lia sayang,",
+    greeting: "Kestin sayang,",
     paragraphs: [
       "Selamat ulang tahun, sayang. Aku sudah menulis ulang surat ini lebih sering dari yang ingin kuakui, karena tidak ada kata yang terasa cukup besar untukmu.",
       "Terima kasih untuk setiap hari biasa yang kamu ubah menjadi sesuatu yang ingin kuingat. Untuk kesabaranmu, tawamu, obrolan tengah malam, dan pagi-pagi yang tenang.",
@@ -246,7 +246,7 @@ window.BIRTHDAY_CONFIG = {
       "Di mana pun kita berada dan sesibuk apa pun hidup nanti, tolong ingat ini: kamu sangat, sangat dicintai."
     ],
     closing: "Selamanya milikmu,",
-    signature: "Rafi"
+    signature: "Farelie"
   },
 
   /* ---------- Kejutan Ulang Tahun ---------- */
@@ -254,7 +254,7 @@ window.BIRTHDAY_CONFIG = {
     title: "Satu Kejutan Terakhir",
     subtitle: "Kamu sudah sampai di halaman paling akhir.",
     button: "Buka Kadomu",
-    message: "Selamat ulang tahun, Lia! Terima kasih sudah menjadi bagian terindah dalam hidupku. Ini baru awal dari satu tahun lagi yang penuh dengan kita.",
+    message: "Selamat ulang tahun, Kestin! Terima kasih sudah menjadi bagian terindah dalam hidupku. Ini baru awal dari satu tahun lagi yang penuh dengan kita.",
     photo: "assets/images/surprise-photo.svg",
     giftTitle: "Kadomu",
     giftDescription: "Liburan akhir pekan — hanya kita berdua. Siapkan tas kecil, sisanya biar aku yang urus.",
