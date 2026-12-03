@@ -77,9 +77,9 @@ Buka `js/config.js`, ganti teks di dalam tanda kutip, simpan, lalu refresh brows
 
 ### Nama & tanggal
 ```js
-partner:  { name: "Aurelia", nickname: "Lia", photo: "assets/images/profile.jpg" },
-sender:   { name: "Rafi" },
-birthday: "1999-11-12",   // YYYY-MM-DD (tahun dipakai untuk "turning 27")
+partner:  { name: "Dyah Nuriah Kusumawati", nickname: "Kestin", photo: "assets/images/profile.jpg" },
+sender:   { name: "Farelie" },
+birthday: "1999-12-17",   // YYYY-MM-DD (tahun dipakai untuk "menuju 27")
 showAge:  true,           // false = sembunyikan umur
 firstMet: "2023-02-14",   // untuk "1.359 days of us"
 ```
