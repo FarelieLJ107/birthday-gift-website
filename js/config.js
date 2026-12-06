@@ -27,7 +27,7 @@ window.BIRTHDAY_CONFIG = {
   /* ---------- Tanggal penting ---------- */
   birthday: "1999-12-17",       // tanggal lahir — tahun dipakai untuk menghitung umur
   showAge: true,                // tampilkan "menuju 27" di dashboard
-  firstMet: "2023-02-14",       // tanggal pertama bertemu / jadian
+  firstMet: "2023-02-14",       // tanggal pertama kenal / mulai ngobrol / jadian
 
   /* ---------- Halaman pembuka ---------- */
   intro: {
@@ -180,37 +180,37 @@ window.BIRTHDAY_CONFIG = {
   moments: [
     {
       date: "2023-02-14",
-      title: "Hari Kita Bertemu",
+      title: "Hari Pertama Kita Ngobrol",
       photo: "assets/images/moment-01.svg",
-      story: "Selasa biasa yang berubah jadi hari terpenting di tahun itu. Aku masih ingat baju yang kamu pakai.",
+      story: "Pesan pertama yang awalnya biasa saja — siapa sangka obrolan kecil itu jadi awal dari semuanya.",
       sticker: "heart"
     },
     {
       date: "2023-02-18",
-      title: "Foto Pertama Kita",
+      title: "Video Call Pertama",
       photo: "assets/images/moment-02.svg",
-      story: "Empat hari kemudian — satu foto, sedikit buram, tapi benar-benar sempurna.",
+      story: "Pertama kalinya mendengar suaramu dan melihat senyummu secara langsung, walau cuma lewat layar. Gugupnya masih kuingat.",
       sticker: "star"
     },
     {
       date: "2023-07-21",
-      title: "Momen Favorit Kita",
+      title: "Malam Ngobrol Sampai Lupa Waktu",
       photo: "assets/images/moment-03.svg",
-      story: "Golden hour, kaki pegal, dan pertama kalinya kamu menggenggam tanganku tanpa kuminta.",
+      story: "Kota kita berbeda, tapi malam itu rasanya seperti duduk di ruangan yang sama. Tahu-tahu sudah pagi.",
       sticker: "flower"
     },
     {
       date: "2024-01-30",
       title: "Hal-Hal Kecil yang Kuingat",
       photo: "assets/images/moment-04.svg",
-      story: "Caramu bersenandung saat memasak. Caramu bilang 'bentar bentar bentar' sebelum setiap lelucon. Aku ingat semuanya.",
+      story: "Caramu bilang 'bentar bentar bentar' sebelum cerita lucu. Notifikasi darimu yang selalu kutunggu. Suaramu yang mulai serak kalau sudah ngantuk. Aku ingat semuanya.",
       sticker: "sparkles"
     },
     {
       date: "today",                 // "today" = otomatis tanggal hari ini
       title: "Hari Ini, Hari Spesialmu",
       photo: "assets/images/moment-05.svg",
-      story: "Dan sekarang, di sinilah kita. Satu tahun lagi kamu ada di dunia ini — keberuntungan terbesar bagi kami semua, terutama aku.",
+      story: "Hari ini aku mungkin belum bisa ada di sampingmu, tapi dari jauh pun kamu sedang dirayakan. Satu tahun lagi kamu ada di dunia ini — dan semoga tahun ini juga tahun kita akhirnya bertemu.",
       sticker: "gift"
     }
   ],
@@ -221,15 +221,15 @@ window.BIRTHDAY_CONFIG = {
   reasons: [
     { icon: "smile",    title: "Tawamu",                description: "Keras, menular, dan bisa memperbaiki hari terburukku dalam sekitar tiga detik." },
     { icon: "sun",      title: "Kamu pagiku",           description: "Pesan 'selamat pagi' darimu adalah hal pertama yang kucari setiap hari." },
-    { icon: "shield",   title: "Kamu membuatku tenang", description: "Di dekatmu aku tidak perlu berpura-pura. Aku cukup jadi diriku sendiri, dan itu sudah cukup." },
-    { icon: "coffee",   title: "Ritual kecil kita",     description: "Kopi hari Minggu, nonton film hari Jumat, dan cara kita selalu berbagi makanan penutup." },
+    { icon: "shield",   title: "Kamu membuatku tenang", description: "Walau terpisah jarak, bersamamu aku tidak perlu berpura-pura. Aku cukup jadi diriku sendiri, dan itu sudah cukup." },
+    { icon: "coffee",   title: "Ritual kecil kita",     description: "Ucapan selamat pagi, video call sebelum tidur, dan nonton film bareng dari layar masing-masing." },
     { icon: "heart",    title: "Hatimu yang baik",      description: "Kamu lembut pada semua orang — orang asing, hewan, bahkan aku saat sedang cemberut." },
     { icon: "star",     title: "Mimpimu besar",         description: "Melihatmu mengejar cita-cita membuatku ingin jadi lebih baik juga." },
     { icon: "moon",     title: "Kamu di tengah malam",  description: "Kamu yang mengantuk, konyol, dan jujur jam 2 pagi adalah salah satu orang favoritku." },
     { icon: "book",     title: "Kamu selalu ingat",     description: "Detail kecil yang hanya sekali kusebut — kamu simpan seperti harta karun." },
-    { icon: "music",    title: "Suara nyanyianmu",      description: "Fals di mobil, volume penuh, tanpa malu sedikit pun. Jangan pernah berhenti." },
-    { icon: "flower",   title: "Kamu membuat segalanya indah", description: "Bunga di meja, coretan di struk belanja — kamu membuat hari biasa jadi menyenangkan." },
-    { icon: "feather",  title: "Kesabaranmu",           description: "Kamu menungguku, menjelaskan dua kali, dan tidak pernah membuatku merasa kecil." },
+    { icon: "music",    title: "Suara nyanyianmu",      description: "Fals di voice note, volume penuh, tanpa malu sedikit pun. Jangan pernah berhenti." },
+    { icon: "flower",   title: "Kamu membuat segalanya indah", description: "Stiker lucu, foto random, pesan kecil di tengah hari — kamu membuat hari biasa jadi menyenangkan." },
+    { icon: "feather",  title: "Kesabaranmu",           description: "Kamu sabar menunggu balasanku, menunggu hari kita bertemu, dan tidak pernah membuatku merasa kecil." },
     { icon: "sparkles", title: "Karena kamu adalah kamu", description: "Tidak ada alasan yang cukup besar. Hanya kamu — seutuhnya — selalu." }
   ],
 
@@ -267,7 +267,7 @@ window.BIRTHDAY_CONFIG = {
                              icon: "star" | "heart" | "gift" | "sparkles" | "flower"
      Quest 2  trivia       : kuis ringan. Kosongkan `questions` ([]) agar pertanyaan
                              dibuat OTOMATIS dari isi config ini (tanggal pertama
-                             bertemu, album/`tag` di `memories`, daftar `reasons`), jadi
+                             kenal, album/`tag` di `memories`, daftar `reasons`), jadi
                              tidak ada jawaban yang dikarang. Isi sendiri dengan format:
                              { question: "...", options: ["A","B","C"], answer: 0 }
                              (answer = nomor urut jawaban benar, mulai dari 0).
