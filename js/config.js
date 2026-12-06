@@ -254,11 +254,11 @@ window.BIRTHDAY_CONFIG = {
     title: "Satu Kejutan Terakhir",
     subtitle: "Kamu sudah sampai di halaman paling akhir.",
     button: "Buka Kadomu",
-    message: "Selamat ulang tahun, Kestin! Terima kasih sudah menjadi bagian terindah dalam hidupku. Ini baru awal dari satu tahun lagi yang penuh dengan kita.",
+    message: "Selamat ulang tahun, Kestin! Terima kasih sudah menjadi bagian terindah dalam hidupku, walau dari jauh. Ini baru awal dari satu tahun lagi yang penuh dengan kita — dan semoga jadi tahun kita akhirnya bertemu.",
     photo: "assets/images/surprise-photo.svg",
     giftTitle: "Kadomu",
-    giftDescription: "Liburan akhir pekan — hanya kita berdua. Siapkan tas kecil, sisanya biar aku yang urus.",
-    giftNote: "berlaku selamanya, bisa ditukar dengan satu pelukan"
+    giftDescription: "Kupon Hari Pertama Kita: saat kita akhirnya bertemu, hari itu sepenuhnya milikmu. Kamu yang pilih tempat, makanan, dan rencananya — aku yang datang.",
+    giftNote: "berlaku selamanya, termasuk satu pelukan yang sudah lama tertunda"
   },
 
   /* ---------- Misi Ulang Tahun: perburuan harta karun mini (3 token) ----------
