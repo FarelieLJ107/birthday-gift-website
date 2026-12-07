@@ -99,15 +99,15 @@ window.BIRTHDAY_CONFIG = {
     {
       id: "tawa-lepas",
       title: "Tawa yang Tertangkap Kamera",
-      date: "2023-07-21",
-      tag: "Lucu",
-      size: "wide",
-      photo: "assets/images/memory-03.svg",
-      caption: "Tawamu yang ini bisa kudengar walau cuma lewat foto.",
-      story: "Ada foto yang bagus karena posenya, dan ada foto yang bagus karena orangnya bahagia. Yang ini jenis kedua.",
-      note: "tawa favoritku sedunia.",
-      location: "Dari story-mu",
-      extraPhotos: ["assets/images/memory-05.svg"]
+      date: "2026-10-22",
+      tag: "Video Call",
+      size: "tall",
+      photo: "assets/images/kestin-tawa-video-call.jpg",
+      caption: "Ketawa sampai matanya merem, dan di kotak kecil pojok layar aku ikut ketawa juga.",
+      story: "Ini potongan dari rekaman layar waktu kita video call. Kamu ketawa sampai kepalanya mundur ke belakang, terus aku di kotak kecil pojok kanan juga nggak bisa berhenti. Beda kota, tapi ketawanya barengan.",
+      note: "ketawa barengan, walau beda layar.",
+      location: "Dari rekaman layar video call kita",
+      extraPhotos: []
     },
     {
       id: "video-call",
@@ -332,7 +332,7 @@ window.BIRTHDAY_CONFIG = {
         message: "Beberapa foto kamu yang selalu ingin kulihat lagi.",
         photos: [
           { src: "assets/images/kestin-senyum-favorit.jpg", caption: "Senyum Favoritku" },
-          { src: "assets/images/memory-03.svg", caption: "Tawa yang Tertangkap Kamera" },
+          { src: "assets/images/kestin-tawa-video-call.jpg", caption: "Tawa yang Tertangkap Kamera" },
           { src: "assets/images/memory-07.svg", caption: "Senyum Malu-Malu" }
         ]
       },
