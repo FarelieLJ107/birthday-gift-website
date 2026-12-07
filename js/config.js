@@ -77,9 +77,9 @@ window.BIRTHDAY_CONFIG = {
       tag: "Senyummu",
       size: "tall",
       photo: "assets/images/kestin-senyum-favorit.jpg",
-      caption: "Senyum yang selalu berhasil bikin hariku lebih ringan.",
-      story: "Kalau hariku lagi berat, aku buka lagi foto ini. Entah kenapa, semuanya langsung terasa baik-baik saja.",
-      note: "simpan senyum ini buat aku, ya.",
+      caption: "Kepalamu agak miring, senyumnya kecil, terus aku langsung lupa tadi mau ngomong apa.",
+      story: "Lampu di belakangmu sampai blur semua, jadi yang kelihatan jelas cuma senyummu. Foto ini yang paling sering kubuka kalau lagi kangen, soalnya pas lihat ini kamu rasanya nggak sejauh itu.",
+      note: "kemeja putih + senyum ini = kombinasi favoritku.",
       location: "Dikirim lewat WhatsApp",
       extraPhotos: []
     },
