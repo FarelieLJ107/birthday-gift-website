@@ -68,7 +68,7 @@
     var b = document.createElement("button");
     b.type = "button";
     b.className = "quest-hidden";
-    b.setAttribute("aria-label", "Benda kecil tersembunyi — ketuk untuk mengambilnya");
+    b.setAttribute("aria-label", "Benda kecil tersembunyi, ketuk untuk mengambilnya");
     b.innerHTML = Icons.svg(icon);
     b.addEventListener("click", function (e) {
       if (!award(1)) return;
@@ -141,7 +141,7 @@
     var box = document.getElementById("questTrivia");
     if (!box) return;
     if (has(2)) {
-      box.innerHTML = '<p class="quest-done-note">' + Icons.svg("check") + " Semua terjawab — token 2 terkumpul.</p>";
+      box.innerHTML = '<p class="quest-done-note">' + Icons.svg("check") + " Semua terjawab, token 2 terkumpul.</p>";
       return;
     }
     if (!has(1)) {
@@ -237,7 +237,7 @@
     });
     html += "</div>";
     html += done
-      ? '<p class="quest-done-note">' + Icons.svg("check") + " Gambar utuh — token 3 terkumpul.</p>"
+      ? '<p class="quest-done-note">' + Icons.svg("check") + " Gambarnya sudah utuh, token 3 terkumpul.</p>"
       : '<p class="puzzle__hint">' + U.esc((Q.puzzle || {}).intro || "Ketuk dua potongan untuk menukarnya.") + "</p>";
     box.innerHTML = html;
     // set the artwork through the DOM (safe for any file name)
@@ -353,7 +353,7 @@
       puzzle.order = [];
       placeHidden();
       renderTrivia(); renderPuzzle();
-      U.toast("Misi diatur ulang — selamat berburu!");
+      U.toast("Misi diatur ulang. Selamat berburu!");
     });
 
     listeners.push(function (s, newToken) {

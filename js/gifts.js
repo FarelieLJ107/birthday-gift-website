@@ -40,7 +40,7 @@
     var state = isLocked(g) ? "locked" : isOpened(g) ? "opened" : "closed";
     var statusText = state === "locked" ? "Terkunci" : state === "opened" ? "Sudah dibuka · ketuk untuk buka lagi" : "Ketuk untuk membuka";
     return '<button type="button" class="gift-box gift-box--' + (g.index % 4) + " is-" + state + '" data-id="' + U.esc(g.id) + '"' +
-      ' aria-label="Hadiah ' + num + ": " + U.esc(g.label || g.title || "") + " — " + statusText + '">' +
+      ' aria-label="Hadiah ' + num + ": " + U.esc(g.label || g.title || "") + ", " + statusText + '">' +
       '<span class="gift-box__art" aria-hidden="true">' +
         '<span class="gift-box__lid"><span class="gift-box__bow"></span></span>' +
         '<span class="gift-box__base"></span>' +
@@ -93,7 +93,7 @@
         "</div>";
     } else { // letter / final gift
       h += '<article class="gift-letter"><p class="hand">' + U.esc(g.message || "") + "</p>" +
-        '<p class="gift-letter__sign hand">— ' + U.esc(g.signature || sender.name || "") + "</p></article>";
+        '<p class="gift-letter__sign hand">' + U.esc(g.signature || sender.name || "") + "</p></article>";
     }
     return h;
   }

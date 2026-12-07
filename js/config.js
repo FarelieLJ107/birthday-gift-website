@@ -1,5 +1,5 @@
 /* ==========================================================================
-   config.js — SATU-SATUNYA FILE YANG PERLU KAMU EDIT
+   config.js: SATU-SATUNYA FILE YANG PERLU KAMU EDIT
    --------------------------------------------------------------------------
    Semua nama, tanggal, foto, cerita, alasan, surat, kejutan, dan musik
    diatur di sini. Ganti teks di dalam tanda kutip, simpan, lalu refresh.
@@ -25,7 +25,7 @@ window.BIRTHDAY_CONFIG = {
   },
 
   /* ---------- Tanggal penting ---------- */
-  birthday: "1999-12-17",       // tanggal lahir — tahun dipakai untuk menghitung umur
+  birthday: "1999-12-17",       // tanggal lahir; tahunnya dipakai untuk menghitung umur
   showAge: true,                // tampilkan "menuju 27" di dashboard
   firstMet: "2023-02-14",       // tanggal pertama kenal / mulai ngobrol / jadian
 
@@ -42,11 +42,11 @@ window.BIRTHDAY_CONFIG = {
     headline: "Selamat Ulang Tahun, Orang Favoritku",
     heroPhoto: "assets/images/hero.svg",
     heroCaption: "hal terbaik yang pernah terjadi dalam hidupku",
-    note: "Aku membuat buku kecil ini supaya kamu bisa membawa sepotong cerita kita ke mana pun kamu pergi. Pelan-pelan saja, buka setiap halamannya, dan ingat — setiap halaman ini tentang kamu."
+    note: "Aku membuat buku kecil ini supaya kamu bisa membawa sepotong cerita kita ke mana pun kamu pergi. Pelan-pelan saja, buka setiap halamannya, dan ingat: setiap halaman ini tentang kamu."
   },
 
   /* ---------- Musik latar ----------
-     Musik TIDAK diputar otomatis — penerima menekan tombol musik dulu. */
+     Musik TIDAK diputar otomatis; penerima menekan tombol musik dulu. */
   music: {
     src: "assets/music/our-song.mp3",
     title: "Lagu Kita",
@@ -57,14 +57,14 @@ window.BIRTHDAY_CONFIG = {
 
   /* ---------- Galeri Kamu: "Potret Kesayanganku" (galeri + halaman detail) ----------
      Isi dengan FOTO PASANGANMU (selfie, foto yang dia kirim, screenshot video call, dst).
-     Semua teks di bawah adalah CONTOH — ganti dengan kata-katamu sendiri.
+     Semua teks di bawah adalah CONTOH, ganti dengan kata-katamu sendiri.
 
      title       : judul foto
      date        : tanggal foto (YYYY-MM-DD)
      tag         : album / kategori untuk filter di atas galeri
      size        : "normal" | "tall" | "wide"  (bentuk kartu di grid)
      photo       : path foto di assets/images/
-     caption     : kalimat singkat — kenapa kamu suka foto ini
+     caption     : kalimat singkat, kenapa kamu suka foto ini
      story       : cerita lebih panjang di halaman detail
      note        : catatan tulisan tangan (kosong = tidak ditampilkan)
      location    : asal foto, misal "Dikirim lewat WhatsApp" (kosong = tidak ditampilkan)
@@ -90,7 +90,7 @@ window.BIRTHDAY_CONFIG = {
       tag: "Selfie",
       size: "normal",
       photo: "assets/images/memory-02.svg",
-      caption: "Masih ngantuk, rambut berantakan — tetap cantik.",
+      caption: "Masih ngantuk, rambut berantakan, tapi tetap cantik.",
       story: "Foto sederhana, tanpa filter, tanpa pose. Justru karena itu aku suka: ini kamu yang paling apa adanya.",
       note: "cantik tanpa usaha itu curang, tahu.",
       location: "Dikirim lewat WhatsApp",
@@ -182,7 +182,7 @@ window.BIRTHDAY_CONFIG = {
       date: "2023-02-14",
       title: "Hari Pertama Kita Ngobrol",
       photo: "assets/images/moment-01.svg",
-      story: "Pesan pertama yang awalnya biasa saja — siapa sangka obrolan kecil itu jadi awal dari semuanya.",
+      story: "Pesan pertama yang awalnya biasa saja. Siapa sangka obrolan kecil itu jadi awal dari semuanya.",
       sticker: "heart"
     },
     {
@@ -210,7 +210,7 @@ window.BIRTHDAY_CONFIG = {
       date: "today",                 // "today" = otomatis tanggal hari ini
       title: "Hari Ini, Hari Spesialmu",
       photo: "assets/images/moment-05.svg",
-      story: "Hari ini aku mungkin belum bisa ada di sampingmu, tapi dari jauh pun kamu sedang dirayakan. Satu tahun lagi kamu ada di dunia ini — dan semoga tahun ini juga tahun kita akhirnya bertemu.",
+      story: "Hari ini aku mungkin belum bisa ada di sampingmu, tapi dari jauh pun kamu sedang dirayakan. Satu tahun lagi kamu ada di dunia ini, dan semoga tahun ini juga jadi tahun kita akhirnya bertemu.",
       sticker: "gift"
     }
   ],
@@ -223,14 +223,14 @@ window.BIRTHDAY_CONFIG = {
     { icon: "sun",      title: "Kamu pagiku",           description: "Pesan 'selamat pagi' darimu adalah hal pertama yang kucari setiap hari." },
     { icon: "shield",   title: "Kamu membuatku tenang", description: "Walau terpisah jarak, bersamamu aku tidak perlu berpura-pura. Aku cukup jadi diriku sendiri, dan itu sudah cukup." },
     { icon: "coffee",   title: "Ritual kecil kita",     description: "Ucapan selamat pagi, video call sebelum tidur, dan nonton film bareng dari layar masing-masing." },
-    { icon: "heart",    title: "Hatimu yang baik",      description: "Kamu lembut pada semua orang — orang asing, hewan, bahkan aku saat sedang cemberut." },
+    { icon: "heart",    title: "Hatimu yang baik",      description: "Kamu lembut pada semua orang, ke orang asing, ke hewan, bahkan ke aku waktu lagi cemberut." },
     { icon: "star",     title: "Mimpimu besar",         description: "Melihatmu mengejar cita-cita membuatku ingin jadi lebih baik juga." },
     { icon: "moon",     title: "Kamu di tengah malam",  description: "Kamu yang mengantuk, konyol, dan jujur jam 2 pagi adalah salah satu orang favoritku." },
-    { icon: "book",     title: "Kamu selalu ingat",     description: "Detail kecil yang hanya sekali kusebut — kamu simpan seperti harta karun." },
+    { icon: "book",     title: "Kamu selalu ingat",     description: "Detail kecil yang cuma sekali kusebut pun kamu simpan seperti harta karun." },
     { icon: "music",    title: "Suara nyanyianmu",      description: "Fals di voice note, volume penuh, tanpa malu sedikit pun. Jangan pernah berhenti." },
-    { icon: "flower",   title: "Kamu membuat segalanya indah", description: "Stiker lucu, foto random, pesan kecil di tengah hari — kamu membuat hari biasa jadi menyenangkan." },
+    { icon: "flower",   title: "Kamu membuat segalanya indah", description: "Stiker lucu, foto random, pesan kecil di tengah hari: kamu bikin hari biasa jadi menyenangkan." },
     { icon: "feather",  title: "Kesabaranmu",           description: "Kamu sabar menunggu balasanku, menunggu hari kita bertemu, dan tidak pernah membuatku merasa kecil." },
-    { icon: "sparkles", title: "Karena kamu adalah kamu", description: "Tidak ada alasan yang cukup besar. Hanya kamu — seutuhnya — selalu." }
+    { icon: "sparkles", title: "Karena kamu adalah kamu", description: "Nggak ada alasan yang cukup besar buat ini. Cuma kamu, seutuhnya, selalu." }
   ],
 
   /* ---------- Suratku ---------- */
@@ -242,7 +242,7 @@ window.BIRTHDAY_CONFIG = {
     paragraphs: [
       "Selamat ulang tahun, sayang. Aku sudah menulis ulang surat ini lebih sering dari yang ingin kuakui, karena tidak ada kata yang terasa cukup besar untukmu.",
       "Terima kasih untuk setiap hari biasa yang kamu ubah menjadi sesuatu yang ingin kuingat. Untuk kesabaranmu, tawamu, obrolan tengah malam, dan pagi-pagi yang tenang.",
-      "Semoga tahun ini lembut padamu. Semoga tahun ini memberimu semua yang sudah berani kamu harapkan — dan semoga aku bisa ada tepat di sampingmu untuk semuanya.",
+      "Semoga tahun ini lembut padamu. Semoga tahun ini memberimu semua yang sudah berani kamu harapkan, dan semoga aku bisa ada tepat di sampingmu untuk semuanya.",
       "Di mana pun kita berada dan sesibuk apa pun hidup nanti, tolong ingat ini: kamu sangat, sangat dicintai."
     ],
     closing: "Selamanya milikmu,",
@@ -254,10 +254,10 @@ window.BIRTHDAY_CONFIG = {
     title: "Satu Kejutan Terakhir",
     subtitle: "Kamu sudah sampai di halaman paling akhir.",
     button: "Buka Kadomu",
-    message: "Selamat ulang tahun, Kestin! Terima kasih sudah menjadi bagian terindah dalam hidupku, walau dari jauh. Ini baru awal dari satu tahun lagi yang penuh dengan kita — dan semoga jadi tahun kita akhirnya bertemu.",
+    message: "Selamat ulang tahun, Kestin! Terima kasih sudah menjadi bagian terindah dalam hidupku, walau dari jauh. Ini baru awal dari satu tahun lagi yang penuh dengan kita, dan semoga jadi tahun kita akhirnya bertemu.",
     photo: "assets/images/surprise-photo.svg",
     giftTitle: "Kadomu",
-    giftDescription: "Kupon Hari Pertama Kita: saat kita akhirnya bertemu, hari itu sepenuhnya milikmu. Kamu yang pilih tempat, makanan, dan rencananya — aku yang datang.",
+    giftDescription: "Kupon Hari Pertama Kita: saat kita akhirnya bertemu, hari itu sepenuhnya milikmu. Kamu yang pilih tempat, makanan, dan rencananya. Aku tinggal datang.",
     giftNote: "berlaku selamanya, termasuk satu pelukan yang sudah lama tertunda"
   },
 
@@ -283,12 +283,12 @@ window.BIRTHDAY_CONFIG = {
       foundMessage: "Ketemu! Token 1 jadi milikmu."
     },
     trivia: {
-      intro: "Cuma buat seru-seruan — tidak ada orang yang salah di sini, hanya jawaban yang salah.",
+      intro: "Cuma buat seru-seruan. Tidak ada orang yang salah di sini, paling cuma jawabannya.",
       questions: []
     },
     puzzle: {
       image: "assets/images/hero.svg",   // foto untuk puzzle (persegi lebih bagus)
-      grid: 3,                           // 3 = 3×3 kotak (2–4)
+      grid: 3,                           // 3 = 3×3 kotak (boleh 2 sampai 4)
       intro: "Ketuk dua potongan untuk menukarnya sampai gambarnya utuh lagi."
     },
     completeMessage: "Ketiga token sudah terkumpul. Hadiah terakhirmu sudah terbuka!"
@@ -297,7 +297,7 @@ window.BIRTHDAY_CONFIG = {
   /* ---------- Kue Ulang Tahun Interaktif ---------- */
   cake: {
     enabled: true,
-    candles: 3,                          // jumlah lilin (1–9)
+    candles: 3,                          // jumlah lilin (1 sampai 9)
     wishMessage: "Pejamkan mata dan buat permohonan…",
     wishHint: "Pelan-pelan saja. Kalau sudah siap, tiup lilinnya.",
     celebrationTitle: "Selamat Ulang Tahun!",
@@ -313,7 +313,7 @@ window.BIRTHDAY_CONFIG = {
   gifts: {
     enabled: true,
     title: "Hadiah Ulang Tahunmu",
-    subtitle: "Empat kotak kecil. Buka dengan urutan apa pun — kecuali yang terakhir.",
+    subtitle: "Empat kotak kecil. Buka dengan urutan apa pun, kecuali yang terakhir.",
     items: [
       {
         id: "funny",
@@ -343,14 +343,14 @@ window.BIRTHDAY_CONFIG = {
         title: "Pesan Suara Untukmu",
         message: "Cari tempat yang tenang dan besarkan volumenya.",
         audio: "assets/audio/birthday-message.mp3",
-        missingMessage: "Pesan suaranya masih direkam — coba lagi nanti ya ♡"
+        missingMessage: "Pesan suaranya masih direkam, coba lagi nanti ya ♡"
       },
       {
         id: "final",
         type: "letter",
         label: "Hadiah terakhir",
         title: "Satu Hal Kecil Terakhir",
-        message: "Kamu sudah menemukan setiap token, menyelesaikan setiap puzzle, dan membuka setiap kotak. Hadiah yang sebenarnya tidak pernah ada di dalam kotak — melainkan kesempatan untuk merayakanmu, hari ini dan setiap tahun setelahnya.",
+        message: "Kamu sudah menemukan setiap token, menyelesaikan setiap puzzle, dan membuka setiap kotak. Tapi hadiah yang sebenarnya buatku adalah bisa merayakanmu, hari ini dan setiap tahun setelahnya.",
         signature: "",                   // kosong = pakai sender.name
         requiresQuest: true,
         lockedMessage: "Hadiah ini terbuka setelah kamu menyelesaikan Misi Ulang Tahun."
