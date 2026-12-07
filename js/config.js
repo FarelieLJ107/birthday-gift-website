@@ -73,15 +73,15 @@ window.BIRTHDAY_CONFIG = {
     {
       id: "senyum-favorit",
       title: "Senyum Favoritku",
-      date: "2023-02-18",
+      date: "2026-05-18",
       tag: "Senyummu",
       size: "tall",
-      photo: "assets/images/memory-01.svg",
+      photo: "assets/images/kestin-senyum-favorit.jpg",
       caption: "Senyum yang selalu berhasil bikin hariku lebih ringan.",
       story: "Kalau hariku lagi berat, aku buka lagi foto ini. Entah kenapa, semuanya langsung terasa baik-baik saja.",
       note: "simpan senyum ini buat aku, ya.",
       location: "Dikirim lewat WhatsApp",
-      extraPhotos: ["assets/images/memory-07.svg"]
+      extraPhotos: []
     },
     {
       id: "selfie-pagi",
@@ -331,7 +331,7 @@ window.BIRTHDAY_CONFIG = {
         title: "Kotak Kenangan Kecil",
         message: "Beberapa foto kamu yang selalu ingin kulihat lagi.",
         photos: [
-          { src: "assets/images/memory-01.svg", caption: "Senyum Favoritku" },
+          { src: "assets/images/kestin-senyum-favorit.jpg", caption: "Senyum Favoritku" },
           { src: "assets/images/memory-03.svg", caption: "Tawa yang Tertangkap Kamera" },
           { src: "assets/images/memory-07.svg", caption: "Senyum Malu-Malu" }
         ]
