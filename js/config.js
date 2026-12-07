@@ -103,9 +103,9 @@ window.BIRTHDAY_CONFIG = {
       tag: "Video Call",
       size: "tall",
       photo: "assets/images/kestin-tawa-video-call.jpg",
-      caption: "Ketawa sampai matanya merem, dan di kotak kecil pojok layar aku ikut ketawa juga.",
-      story: "Ini potongan dari rekaman layar waktu kita video call. Kamu ketawa sampai kepalanya mundur ke belakang, terus aku di kotak kecil pojok kanan juga nggak bisa berhenti. Beda kota, tapi ketawanya barengan.",
-      note: "ketawa barengan, walau beda layar.",
+      caption: "Ketawa sampai matanya merem dan kepalanya mundur ke belakang.",
+      story: "Kotak kecil di pojok kanan atas itu aku, yang juga nggak bisa berhenti ketawa padahal kita lagi di kota yang beda. Ketawamu nular sampai ke layarku.",
+      note: "screenshot paling berisik di galeriku.",
       location: "Dari rekaman layar video call kita",
       extraPhotos: []
     },
