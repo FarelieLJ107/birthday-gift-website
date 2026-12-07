@@ -29,7 +29,7 @@
       wishing: K.wishMessage || "Pejamkan mata dan buat permohonan…",
       ready: K.wishHint || "Kalau sudah siap, tiup lilinnya.",
       blowing: "Fuuuuh…",
-      done: "Semua lilin sudah padam — selamat ulang tahun!"
+      done: "Semua lilin sudah padam. Selamat ulang tahun!"
     }[s];
     el.status.textContent = msg;
   }

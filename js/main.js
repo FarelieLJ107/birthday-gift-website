@@ -175,7 +175,7 @@
           "</span>" +
           '<span class="reason-card__face reason-card__back" aria-live="polite">' +
             '<span class="reason-card__desc">' + U.esc(r.description) + "</span>" +
-            '<span class="hand">— alasan no. ' + (i + 1) + "</span>" +
+            '<span class="hand">alasan no. ' + (i + 1) + "</span>" +
           "</span>" +
         "</span></button>";
     }).join("");
