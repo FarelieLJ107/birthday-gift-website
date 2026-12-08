@@ -125,12 +125,12 @@ window.BIRTHDAY_CONFIG = {
     {
       id: "gaya-andalan",
       title: "Gaya Andalanmu",
-      date: "2023-11-12",
+      date: "2026-10-04",
       tag: "Selfie",
       size: "tall",
-      photo: "assets/images/memory-05.svg",
-      caption: "Pose yang selalu kamu pakai, dan selalu berhasil.",
-      story: "Kamu punya satu gaya foto yang selalu kamu ulang. Aku nggak pernah bosan melihatnya.",
+      photo: "assets/images/kestin-gaya-andalan.jpg",
+      caption: "Melet sedikit, mata lurus ke kamera, kemeja putih dan kalung salib kecil.",
+      story: "Minggu pagi, jam sembilan lewat dua puluh, foto ini masuk ke WhatsApp-ku. Di belakangmu ada deretan bangku kayu panjang, dan di depan kamera kamu malah keluarin ujung lidah.",
       note: "jangan pernah ganti pose ini.",
       location: "Dikirim lewat WhatsApp",
       extraPhotos: []
