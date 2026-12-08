@@ -541,14 +541,15 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .reasons-progress .btn { grid-row: 1 / span 2; grid-column: 2; }
 
 .reasons-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-.reason-card { position: relative; perspective: 900px; min-height: 172px; text-align: left; }
+.reason-card { position: relative; perspective: 900px; min-height: 172px; text-align: left; display: grid; }
+/* both faces share one grid cell, so the card grows to fit the longer face */
 .reason-card__inner {
-  position: absolute; inset: 0; transform-style: preserve-3d;
+  position: relative; display: grid; transform-style: preserve-3d;
   transition: transform var(--t-slow) var(--ease);
 }
 .reason-card.is-flipped .reason-card__inner { transform: rotateY(180deg); }
 .reason-card__face {
-  position: absolute; inset: 0; padding: 16px; border-radius: var(--r-md);
+  position: relative; grid-area: 1 / 1; padding: 16px; border-radius: var(--r-md);
   -webkit-backface-visibility: hidden; backface-visibility: hidden;
   display: flex; flex-direction: column;
 }
