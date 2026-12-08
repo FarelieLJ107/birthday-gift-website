@@ -116,8 +116,8 @@ window.BIRTHDAY_CONFIG = {
       tag: "Video Call",
       size: "tall",
       photo: "assets/images/kestin-dari-layar-video-call.jpg",
-      caption: "Jarak boleh jauh, tapi kamu selalu terasa dekat.",
-      story: "Tangkapan layar dari salah satu video call kita. Kualitasnya pecah-pecah, tapi tetap jadi salah satu foto paling berharga buatku.",
+      caption: "Kamera dari bawah, kaos hijau mint, rambut agak berantakan, matamu lagi lihat ke layar.",
+      story: "Hampir jam sepuluh malam, telepon kita baru jalan enam menit. HP-mu dipegang rendah, jadi yang kelihatan dagu, kalung kecil, sama langit-langit putih di belakangmu. Aku di kotak kecil pojok kanan itu masih ngomong waktu diam-diam pencet tombol screenshot.",
       note: "screenshot diam-diam, maaf ya.",
       location: "Tangkapan layar video call WhatsApp",
       extraPhotos: []
