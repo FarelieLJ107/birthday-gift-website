@@ -164,14 +164,14 @@ window.BIRTHDAY_CONFIG = {
     {
       id: "selamat-malam",
       title: "Selamat Malam Versi Kamu",
-      date: "2024-06-05",
-      tag: "Video Call",
+      date: "2026-05-13",
+      tag: "Senyummu",
       size: "normal",
-      photo: "assets/images/memory-08.svg",
-      caption: "Wajah ngantuk yang selalu kutunggu sebelum tidur.",
-      story: "Pemandangan terakhir sebelum layar mati di banyak malam kita. Cara paling manis untuk menutup hari.",
-      note: "mimpi indah, sampai besok.",
-      location: "Tangkapan layar video call",
+      photo: "assets/images/kestin-semangat-kerja.jpg",
+      caption: "Pesan yang ikut terkirim: “Semangat babab kerjanya, love u”",
+      story: "Rabu malam, hampir jam sembilan, foto ini masuk ke WhatsApp-ku bareng pesan semangat buat kerjaku. Satu tangan di belakang kepala, poni agak berantakan, anting dan kalung salib kecil, terus senyum tipis ke kamera.",
+      note: "love u too, sayang.",
+      location: "Dikirim lewat WhatsApp",
       extraPhotos: []
     }
   ],
