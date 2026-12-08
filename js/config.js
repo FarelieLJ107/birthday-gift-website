@@ -142,9 +142,9 @@ window.BIRTHDAY_CONFIG = {
       tag: "Lucu",
       size: "tall",
       photo: "assets/images/kestin-ekspresi-stiker.jpg",
-      caption: "Foto yang mungkin ingin kamu hapus. Maaf, sudah kusimpan.",
-      story: "Bukan foto paling rapi, tapi foto paling jujur. Setiap kali melihatnya aku pasti ikut tertawa.",
-      note: "aman di galeriku, selamanya.",
+      caption: "Difoto dari atas, nyengir lebar ke kamera, terus dikelilingi delapan versi kartun dirimu sendiri.",
+      story: "Ada yang melambai, ada yang ngintip dari balik dinding, ada yang matanya jadi hati, ada juga yang monyong minta dicium. Semua panahnya nunjuk ke tengah, dan memang yang paling lucu yang asli, senyumnya paling lebar.",
+      note: "kalau disuruh pilih satu stiker, aku ambil yang tengah.",
       location: "Foto edit dengan stiker kartun",
       extraPhotos: []
     },
