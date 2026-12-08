@@ -138,14 +138,14 @@ window.BIRTHDAY_CONFIG = {
     {
       id: "ekspresi-lucu",
       title: "Ekspresi Paling Lucu",
-      date: "2024-01-30",
+      date: "2026-08-03",
       tag: "Lucu",
-      size: "normal",
-      photo: "assets/images/memory-06.svg",
+      size: "tall",
+      photo: "assets/images/kestin-ekspresi-stiker.jpg",
       caption: "Foto yang mungkin ingin kamu hapus. Maaf, sudah kusimpan.",
       story: "Bukan foto paling rapi, tapi foto paling jujur. Setiap kali melihatnya aku pasti ikut tertawa.",
       note: "aman di galeriku, selamanya.",
-      location: "Tangkapan layar video call",
+      location: "Foto edit dengan stiker kartun",
       extraPhotos: []
     },
     {
