@@ -112,14 +112,14 @@ window.BIRTHDAY_CONFIG = {
     {
       id: "video-call",
       title: "Dari Layar Video Call",
-      date: "2023-09-09",
+      date: "2026-05-17",
       tag: "Video Call",
       size: "tall",
       photo: "assets/images/kestin-dari-layar-video-call.jpg",
       caption: "Jarak boleh jauh, tapi kamu selalu terasa dekat.",
       story: "Tangkapan layar dari salah satu video call kita. Kualitasnya pecah-pecah, tapi tetap jadi salah satu foto paling berharga buatku.",
       note: "screenshot diam-diam, maaf ya.",
-      location: "Tangkapan layar video call",
+      location: "Tangkapan layar video call WhatsApp",
       extraPhotos: []
     },
     {
