@@ -229,6 +229,7 @@ window.BIRTHDAY_CONFIG = {
     { icon: "feather",  title: "Kamu apa adanya",         description: "Poni berantakan, tangan di belakang kepala, tanpa pose ribet. Kamu kirim dirimu apa adanya, dan justru itu yang paling kusuka." },
     { icon: "clock",    title: "Kabarmu di jam berapa pun", description: "Pagi jam tujuh kurang seperempat, jam sembilan lewat, sampai malam hampir jam sembilan. Fotomu datang di jam yang beda-beda, dan semuanya kusimpan." },
     { icon: "book",     title: "Galeriku penuh kamu",     description: "Ada folder khusus namamu di HP-ku. Isinya sekarang jadi halaman-halaman di buku kecil ini." },
+    { icon: "shield",   title: "Kamu terima aku apa adanya", description: "Kamu suka aku apa adanya, kamu menerima semua kekuranganku, dan kamu tetap mau sama aku yang banyak kurangnya ini." },
     { icon: "sparkles", title: "Karena kamu adalah kamu", description: "Nggak ada alasan yang cukup besar buat ini. Cuma kamu, seutuhnya, selalu." }
   ],
 
