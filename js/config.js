@@ -150,16 +150,16 @@ window.BIRTHDAY_CONFIG = {
     },
     {
       id: "senyum-malu",
-      title: "Senyum Malu-Malu",
-      date: "2024-02-14",
-      tag: "Senyummu",
-      size: "wide",
-      photo: "assets/images/memory-07.svg",
-      caption: "Senyum yang muncul waktu kamu berusaha menahannya.",
-      story: "Kamu bilang fotonya jelek. Aku bilang ini salah satu foto terbaikmu. Aku masih yakin aku yang benar.",
-      note: "terbukti: aku benar.",
+      title: "Mawar Kesayangan",
+      date: "2026-04-18",
+      tag: "Selfie",
+      size: "tall",
+      photo: "assets/images/kestin-mawar-merah.jpg",
+      caption: "Helm masih terpasang, kacanya diangkat, setangkai mawar merah di samping pipi.",
+      story: "Kamu selfie di luar, cahaya matahari dari atas sampai bikin garis terang di foto. Mawarnya masih dibungkus plastik bening dan pita putih, kamu pegang dekat wajah, dan matamu lurus ke kamera.",
+      note: "mawarnya cantik, yang pegang lebih cantik.",
       location: "Dikirim lewat WhatsApp",
-      extraPhotos: ["assets/images/memory-01.svg"]
+      extraPhotos: []
     },
     {
       id: "selamat-malam",
@@ -333,7 +333,7 @@ window.BIRTHDAY_CONFIG = {
         photos: [
           { src: "assets/images/kestin-senyum-favorit.jpg", caption: "Senyum Favoritku" },
           { src: "assets/images/kestin-tawa-video-call.jpg", caption: "Tawa yang Tertangkap Kamera" },
-          { src: "assets/images/memory-07.svg", caption: "Senyum Malu-Malu" }
+          { src: "assets/images/kestin-mawar-merah.jpg", caption: "Mawar Kesayangan" }
         ]
       },
       {
