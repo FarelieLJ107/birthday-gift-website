@@ -219,18 +219,18 @@ window.BIRTHDAY_CONFIG = {
      icon: heart | smile | sun | coffee | moon | flower | star | sparkles |
            book | music | shield | feather | camera | gift | clock                     */
   reasons: [
-    { icon: "smile",    title: "Senyummu yang bikin lupa", description: "Kepala agak miring, senyumnya kecil, terus aku langsung lupa tadi mau ngomong apa." },
-    { icon: "sparkles", title: "Tawamu yang nular",       description: "Kamu ketawa sampai matanya merem, dan aku di kotak kecil layar video call ikut ketawa padahal kita beda kota." },
-    { icon: "camera",   title: "Kamu nggak takut kelihatan lucu", description: "Melet ke kamera, nyengir lebar di tengah delapan stiker kartun dirimu sendiri. Di depanku kamu nggak pernah jaim." },
-    { icon: "moon",     title: "Video call malam kita",   description: "Kamera dari bawah, rambut agak berantakan, kaos santai. Kamu tetap mau video call apa adanya, dan itu yang bikin aku betah." },
-    { icon: "sun",      title: "Kiriman Minggu pagimu",   description: "Hari Minggu, jam tujuh kurang seperempat, fotomu sudah masuk ke WhatsApp-ku. Cara paling enak buat mulai hari." },
-    { icon: "flower",   title: "Kamu dan mawar merah",    description: "Helm masih terpasang, mawar merah di samping pipi, dan kamu tetap kelihatan manis." },
-    { icon: "heart",    title: "Semangat darimu",         description: "“Semangat babab kerjanya, love u.” Satu kalimat pendek di Rabu malam, dan capekku langsung hilang setengah." },
-    { icon: "feather",  title: "Kamu apa adanya",         description: "Poni berantakan, tangan di belakang kepala, tanpa pose ribet. Kamu kirim dirimu apa adanya, dan justru itu yang paling kusuka." },
-    { icon: "clock",    title: "Kabarmu di jam berapa pun", description: "Pagi jam tujuh kurang seperempat, jam sembilan lewat, sampai malam hampir jam sembilan. Fotomu datang di jam yang beda-beda, dan semuanya kusimpan." },
-    { icon: "book",     title: "Galeriku penuh kamu",     description: "Ada folder khusus namamu di HP-ku. Isinya sekarang jadi halaman-halaman di buku kecil ini." },
-    { icon: "shield",   title: "Kamu terima aku apa adanya", description: "Kamu suka aku apa adanya, kamu menerima semua kekuranganku, dan kamu tetap mau sama aku yang banyak kurangnya ini." },
-    { icon: "sparkles", title: "Karena kamu adalah kamu", description: "Nggak ada alasan yang cukup besar buat ini. Cuma kamu, seutuhnya, selalu." }
+    { icon: "smile",    title: "Senyummu",                  description: "Senyummu sederhana, tapi selalu berhasil bikin aku lupa sama semua yang lagi kupikirin." },
+    { icon: "sparkles", title: "Tawamu",                    description: "Dengar kamu ketawa, walau cuma lewat layar, sudah cukup bikin hariku terasa lebih ringan." },
+    { icon: "camera",   title: "Kamu yang ceria",           description: "Di depanku kamu nggak pernah jaim. Sisi lucu dan konyolmu itu yang bikin aku makin sayang." },
+    { icon: "moon",     title: "Kamu selalu ada",           description: "Sejauh apa pun jarak kita, kamu tetap menyempatkan waktu buat video call dan menemaniku." },
+    { icon: "sun",      title: "Kabar darimu",              description: "Satu pesan atau satu foto darimu di pagi hari sudah cukup jadi alasanku semangat menjalani hari." },
+    { icon: "flower",   title: "Cantik dengan caramu",      description: "Pakai helm atau dengan poni berantakan sekalipun, kamu tetap cantik di mataku." },
+    { icon: "heart",    title: "Perhatianmu",               description: "Kamu selalu menyayangiku, menyemangatiku, dan mengkhawatirkanku. Setiap kali kamu begitu, capek, lelah, dan letihku langsung hilang seketika." },
+    { icon: "feather",  title: "Kamu apa adanya",           description: "Kamu nggak pernah berpura-pura di depanku. Kamu tampil apa adanya, dan justru itu yang paling kusuka." },
+    { icon: "clock",    title: "Kamu selalu ngabarin",      description: "Pagi atau malam, kamu selalu menyempatkan diri buat ngabarin aku. Hal kecil yang berarti besar buatku." },
+    { icon: "book",     title: "Galeriku penuh kamu",       description: "Galeriku penuh fotomu, dan setiap fotonya selalu bikin aku kangen." },
+    { icon: "shield",   title: "Kamu terima aku apa adanya", description: "Kamu menyukaiku apa adanya dan menerima semua kekuranganku. Terima kasih sudah mau bersamaku yang masih banyak kurangnya ini." },
+    { icon: "sparkles", title: "Karena kamu adalah kamu",   description: "Nggak ada alasan yang cukup besar buat ini. Cuma kamu, seutuhnya, selalu." }
   ],
 
   /* ---------- Suratku ---------- */
