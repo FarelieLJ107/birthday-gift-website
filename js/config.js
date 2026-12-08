@@ -217,19 +217,18 @@ window.BIRTHDAY_CONFIG = {
 
   /* ---------- Alasan Aku Sayang Kamu ----------
      icon: heart | smile | sun | coffee | moon | flower | star | sparkles |
-           book | music | shield | feather | camera | gift                     */
+           book | music | shield | feather | camera | gift | clock                     */
   reasons: [
-    { icon: "smile",    title: "Tawamu",                description: "Keras, menular, dan bisa memperbaiki hari terburukku dalam sekitar tiga detik." },
-    { icon: "sun",      title: "Kamu pagiku",           description: "Pesan 'selamat pagi' darimu adalah hal pertama yang kucari setiap hari." },
-    { icon: "shield",   title: "Kamu membuatku tenang", description: "Walau terpisah jarak, bersamamu aku tidak perlu berpura-pura. Aku cukup jadi diriku sendiri, dan itu sudah cukup." },
-    { icon: "coffee",   title: "Ritual kecil kita",     description: "Ucapan selamat pagi, video call sebelum tidur, dan nonton film bareng dari layar masing-masing." },
-    { icon: "heart",    title: "Hatimu yang baik",      description: "Kamu lembut pada semua orang, ke orang asing, ke hewan, bahkan ke aku waktu lagi cemberut." },
-    { icon: "star",     title: "Mimpimu besar",         description: "Melihatmu mengejar cita-cita membuatku ingin jadi lebih baik juga." },
-    { icon: "moon",     title: "Kamu di tengah malam",  description: "Kamu yang mengantuk, konyol, dan jujur jam 2 pagi adalah salah satu orang favoritku." },
-    { icon: "book",     title: "Kamu selalu ingat",     description: "Detail kecil yang cuma sekali kusebut pun kamu simpan seperti harta karun." },
-    { icon: "music",    title: "Suara nyanyianmu",      description: "Fals di voice note, volume penuh, tanpa malu sedikit pun. Jangan pernah berhenti." },
-    { icon: "flower",   title: "Kamu membuat segalanya indah", description: "Stiker lucu, foto random, pesan kecil di tengah hari: kamu bikin hari biasa jadi menyenangkan." },
-    { icon: "feather",  title: "Kesabaranmu",           description: "Kamu sabar menunggu balasanku, menunggu hari kita bertemu, dan tidak pernah membuatku merasa kecil." },
+    { icon: "smile",    title: "Senyummu yang bikin lupa", description: "Kepala agak miring, senyumnya kecil, terus aku langsung lupa tadi mau ngomong apa." },
+    { icon: "sparkles", title: "Tawamu yang nular",       description: "Kamu ketawa sampai matanya merem, dan aku di kotak kecil layar video call ikut ketawa padahal kita beda kota." },
+    { icon: "camera",   title: "Kamu nggak takut kelihatan lucu", description: "Melet ke kamera, nyengir lebar di tengah delapan stiker kartun dirimu sendiri. Di depanku kamu nggak pernah jaim." },
+    { icon: "moon",     title: "Video call malam kita",   description: "Kamera dari bawah, rambut agak berantakan, kaos santai. Kamu tetap mau video call apa adanya, dan itu yang bikin aku betah." },
+    { icon: "sun",      title: "Kiriman Minggu pagimu",   description: "Hari Minggu, jam tujuh kurang seperempat, fotomu sudah masuk ke WhatsApp-ku. Cara paling enak buat mulai hari." },
+    { icon: "flower",   title: "Kamu dan mawar merah",    description: "Helm masih terpasang, mawar merah di samping pipi, dan kamu tetap kelihatan manis." },
+    { icon: "heart",    title: "Semangat darimu",         description: "“Semangat babab kerjanya, love u.” Satu kalimat pendek di Rabu malam, dan capekku langsung hilang setengah." },
+    { icon: "feather",  title: "Kamu apa adanya",         description: "Poni berantakan, tangan di belakang kepala, tanpa pose ribet. Kamu kirim dirimu apa adanya, dan justru itu yang paling kusuka." },
+    { icon: "clock",    title: "Kabarmu di jam berapa pun", description: "Pagi jam tujuh kurang seperempat, jam sembilan lewat, sampai malam hampir jam sembilan. Fotomu datang di jam yang beda-beda, dan semuanya kusimpan." },
+    { icon: "book",     title: "Galeriku penuh kamu",     description: "Ada folder khusus namamu di HP-ku. Isinya sekarang jadi halaman-halaman di buku kecil ini." },
     { icon: "sparkles", title: "Karena kamu adalah kamu", description: "Nggak ada alasan yang cukup besar buat ini. Cuma kamu, seutuhnya, selalu." }
   ],
 
