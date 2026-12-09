@@ -62,6 +62,17 @@
     if (lockedOne) U.setText("giftQuestHintText", lockedOne.lockedMessage || "Hadiah terakhir baru kebuka setelah Misi Ulang Tahun selesai.");
     var meta = document.getElementById("exploreGiftsMeta");
     if (meta) meta.textContent = opened.filter(function (id) { return items.some(function (g) { return g.id === id; }); }).length + "/" + items.length + " dibuka";
+    var resetBtn = document.getElementById("giftsReset");
+    if (resetBtn) resetBtn.hidden = !opened.length;
+  }
+
+  function resetGifts() {
+    if (!opened.length) return;
+    if (!window.confirm("Tutup lagi semua hadiah? Kotaknya bakal kebungkus lagi kayak belum pernah dibuka. Progres Misi Ulang Tahun nggak ikut berubah.")) return;
+    opened = [];
+    U.store.set(KEY, opened);
+    renderGrid();
+    U.toast("Semua hadiah udah dibungkus lagi. Selamat buka ulang ♡");
   }
 
   /* ---------- modal ---------- */
@@ -178,6 +189,8 @@
 
     renderGrid();
     document.getElementById("giftGrid").addEventListener("click", onGridClick);
+    var resetBtn = document.getElementById("giftsReset");
+    if (resetBtn) resetBtn.addEventListener("click", resetGifts);
     modal.addEventListener("click", function (e) { if (e.target.closest("[data-gift-close]")) closeModal(); });
     document.addEventListener("keydown", function (e) {
       if (!modal || modal.hidden) return;
