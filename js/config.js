@@ -18,7 +18,7 @@ window.BIRTHDAY_CONFIG = {
   partner: {
     name: "Dyah Nuriah Kusumawati", // nama lengkap
     nickname: "Kestin",         // nama panggilan (dipakai di sebagian besar tempat)
-    photo: "assets/images/profile.svg"
+    photo: "assets/images/kestin-profil.jpg"
   },
   sender: {
     name: "Farelie"             // nama kamu (pengirim)
