@@ -54,11 +54,11 @@
      Quest 1 — hidden object on an existing page
      ====================================================================== */
   var hidden = { el: null };
-  var PAGES = { home: 1, memories: 1, moments: 1, reasons: 1, letter: 1, surprise: 1 };
+  var PAGES = { home: 1, memories: 1, reasons: 1, letter: 1, surprise: 1 };
 
   function placeHidden() {
     var cfg = Q.hiddenObject || {};
-    var page = PAGES[cfg.page] ? cfg.page : "moments";
+    var page = PAGES[cfg.page] ? cfg.page : "reasons";
     var screen = document.getElementById("screen-" + page);
     if (!screen || has(1)) return;
     var host = screen.querySelector(".page-intro") || screen.querySelector(".countdown-card") || screen.querySelector(".screen__body");
@@ -337,7 +337,7 @@
     placeHidden();
     document.getElementById("questHintBtn").addEventListener("click", function () {
       if (has(1)) return;
-      Router.go(hidden.page || "moments");
+      Router.go(hidden.page || "reasons");
       setTimeout(function () {
         if (!hidden.el) return;
         hidden.el.classList.add("is-hinted");

@@ -113,45 +113,15 @@
   }
 
   function updateJourney(visited) {
-    var n = Math.min(6, visited.length);
+    var PAGES = ["memories", "memory", "reasons", "letter", "surprise"];
+    var n = visited.filter(function (k) { return PAGES.indexOf(k) > -1; }).length;
     U.setText("journeyCount", n);
-    document.getElementById("journeyBar").style.width = (n / 6 * 100) + "%";
-    var map = { memories: "memories", moments: "moments", reasons: "reasons", letter: "letter", surprise: "surprise" };
+    document.getElementById("journeyBar").style.width = (n / PAGES.length * 100) + "%";
+    var map = { memories: "memories", reasons: "reasons", letter: "letter", surprise: "surprise" };
     Object.keys(map).forEach(function (k) {
       var card = U.$(".explore-card--" + map[k]);
       if (card) card.classList.toggle("is-visited", visited.indexOf(k) > -1);
     });
-  }
-
-  /* ======================================================================
-     MOMENTS (timeline)
-     ====================================================================== */
-  function initMoments() {
-    var list = C.moments || [];
-    var tl = document.getElementById("timeline");
-    var rots = [-2.4, 2, -1.4, 1.8, -2];
-    tl.innerHTML = list.map(function (m, i) {
-      var d = U.parseDate(m.date);
-      var isLast = i === list.length - 1;
-      var isToday = m.date === "today" || d.getTime() === U.today().getTime();
-      var special = isLast && isToday || (isLast && /today|hari ini/i.test(m.title || ""));
-      var sticker = Icons.has(m.sticker) ? m.sticker : "heart";
-      return '<li class="t-item reveal' + (special ? " t-item--today" : "") + '" style="--d:' + (i ? 60 : 0) + 'ms">' +
-        '<span class="t-item__dot" aria-hidden="true">' + Icons.svg(sticker) + "</span>" +
-        '<div class="t-item__body">' +
-          '<p class="t-item__date">' + U.esc(isToday ? "Hari ini · " + U.formatDate(d) : U.formatDate(d)) + "</p>" +
-          '<h2 class="t-item__title">' + U.esc(m.title) + "</h2>" +
-          (m.photo ? '<div class="polaroid t-item__photo" style="--rot:' + rots[i % rots.length] + 'deg">' +
-            '<span class="tape ' + (i % 2 ? "tape--tr tape--cream" : "tape--tl") + '" aria-hidden="true"></span>' +
-            U.img(m.photo, m.title) + "</div>" : "") +
-          '<p class="t-item__story">' + U.esc(m.story) + "</p>" +
-          (special ? '<a class="btn btn--primary btn--sm t-item__cta" href="#surprise">Buka kejutanmu ' + Icons.svg("gift") + "</a>" : "") +
-        "</div></li>";
-    }).join("");
-
-    var met = U.parseDate(C.firstMet);
-    U.setText("momentsDays", U.formatNumber(Math.max(0, U.daysBetween(met, U.today()))));
-    U.setText("momentsCount", list.length);
   }
 
   /* ======================================================================
@@ -500,7 +470,6 @@
     initIntro();
     initHome();
     Gallery.init();
-    initMoments();
     initReasons();
     initLetter();
     initSurprise();

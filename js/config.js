@@ -176,45 +176,6 @@ window.BIRTHDAY_CONFIG = {
     }
   ],
 
-  /* ---------- Momen Kecil (lini masa) ---------- */
-  moments: [
-    {
-      date: "2023-02-14",
-      title: "Hari Pertama Kita Ngobrol",
-      photo: "assets/images/moment-01.svg",
-      story: "Pesan pertama yang awalnya biasa saja. Siapa sangka obrolan kecil itu jadi awal dari semuanya.",
-      sticker: "heart"
-    },
-    {
-      date: "2023-02-18",
-      title: "Video Call Pertama",
-      photo: "assets/images/moment-02.svg",
-      story: "Pertama kalinya mendengar suaramu dan melihat senyummu secara langsung, walau cuma lewat layar. Gugupnya masih kuingat.",
-      sticker: "star"
-    },
-    {
-      date: "2023-07-21",
-      title: "Malam Ngobrol Sampai Lupa Waktu",
-      photo: "assets/images/moment-03.svg",
-      story: "Kota kita berbeda, tapi malam itu rasanya seperti duduk di ruangan yang sama. Tahu-tahu sudah pagi.",
-      sticker: "flower"
-    },
-    {
-      date: "2024-01-30",
-      title: "Hal-Hal Kecil yang Kuingat",
-      photo: "assets/images/moment-04.svg",
-      story: "Caramu bilang 'bentar bentar bentar' sebelum cerita lucu. Notifikasi darimu yang selalu kutunggu. Suaramu yang mulai serak kalau sudah ngantuk. Aku ingat semuanya.",
-      sticker: "sparkles"
-    },
-    {
-      date: "today",                 // "today" = otomatis tanggal hari ini
-      title: "Hari Ini, Hari Spesialmu",
-      photo: "assets/images/moment-05.svg",
-      story: "Hari ini aku mungkin belum bisa ada di sampingmu, tapi dari jauh pun kamu sedang dirayakan. Satu tahun lagi kamu ada di dunia ini, dan semoga tahun ini juga jadi tahun kita akhirnya bertemu.",
-      sticker: "gift"
-    }
-  ],
-
   /* ---------- Alasan Aku Sayang Kamu ----------
      icon: heart | smile | sun | coffee | moon | flower | star | sparkles |
            book | music | shield | feather | camera | gift | clock                     */
@@ -263,7 +224,7 @@ window.BIRTHDAY_CONFIG = {
 
   /* ---------- Misi Ulang Tahun: perburuan harta karun mini (3 token) ----------
      Quest 1  hiddenObject : ikon kecil tersembunyi di salah satu halaman.
-                             page: "home" | "memories" | "moments" | "reasons" | "letter"
+                             page: "home" | "memories" | "reasons" | "letter"
                              icon: "star" | "heart" | "gift" | "sparkles" | "flower"
      Quest 2  trivia       : kuis ringan. Kosongkan `questions` ([]) agar pertanyaan
                              dibuat OTOMATIS dari isi config ini (tanggal pertama
@@ -277,9 +238,9 @@ window.BIRTHDAY_CONFIG = {
     title: "Misi Ulang Tahun",
     subtitle: "Tiga tantangan kecil, tiga token, satu hadiah terakhir.",
     hiddenObject: {
-      page: "moments",
+      page: "reasons",
       icon: "star",
-      hint: "Ada bintang kecil yang bersembunyi di halaman Momen Kecil. Lihat baik-baik ✨",
+      hint: "Ada bintang kecil yang bersembunyi di halaman Alasan Aku Sayang Kamu. Lihat baik-baik ✨",
       foundMessage: "Ketemu! Token 1 jadi milikmu."
     },
     trivia: {
