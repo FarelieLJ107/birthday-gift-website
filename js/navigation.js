@@ -1,17 +1,17 @@
 /* ==========================================================================
    navigation.js — tiny hash router (works on file:// and GitHub Pages)
-   Routes:  #intro  #home  #memories  #memory/<id>  #moments  #reasons
+   Routes:  #intro  #home  #memories  #memory/<id>  #reasons
             #letter  #surprise
             #quest (Birthday Quest)  #cake (Birthday Cake)  #gifts (Gift collection)
    ========================================================================== */
 (function () {
   "use strict";
 
-  var ROUTES = ["intro", "home", "memories", "memory", "moments", "reasons", "letter", "surprise", "quest", "cake", "gifts"];
-  var NAV_FOR = { home: "home", memories: "memories", memory: "memories", moments: "moments", letter: "letter", surprise: "surprise", quest: "surprise", cake: "surprise", gifts: "surprise" };
+  var ROUTES = ["intro", "home", "memories", "memory", "reasons", "letter", "surprise", "quest", "cake", "gifts"];
+  var NAV_FOR = { home: "home", memories: "memories", memory: "memories", letter: "letter", surprise: "surprise", quest: "surprise", cake: "surprise", gifts: "surprise" };
   var PARENT = { memory: "memories" };
   var NO_NAV = { intro: true, memory: true };
-  var JOURNEY = ["memories", "memory", "moments", "reasons", "letter", "surprise"];
+  var JOURNEY = ["memories", "memory", "reasons", "letter", "surprise"];
 
   var hooks = {};
   var leaveHooks = {};

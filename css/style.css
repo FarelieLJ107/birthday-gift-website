@@ -178,7 +178,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   position: absolute; z-index: 30;
   left: 12px; right: 12px; bottom: calc(10px + var(--safe-bottom));
   height: var(--nav-h);
-  display: grid; grid-template-columns: repeat(5, 1fr); align-items: center;
+  display: grid; grid-template-columns: repeat(4, 1fr); align-items: center;
   padding: 0 6px;
   background: rgba(255, 255, 255, .94);
   -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
@@ -393,6 +393,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .explore-card--memories { background: linear-gradient(160deg, #FFFFFF 40%, #FDEAF0); }
 .explore-card--reasons  { background: linear-gradient(160deg, #FFFFFF 40%, #FDEFF3); }
+.explore-card--full { grid-column: span 2; min-height: 0; flex-direction: row; align-items: center; justify-content: flex-start; gap: 14px; }
+.explore-card--full .explore-card__icon { position: static; flex: none; }
 .explore-card--wide {
   grid-column: span 2; min-height: 0; flex-direction: row; align-items: center; justify-content: flex-start; gap: 14px;
   background: linear-gradient(120deg, var(--primary), var(--secondary)); color: #fff;

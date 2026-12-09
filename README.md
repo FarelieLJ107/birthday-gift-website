@@ -19,20 +19,19 @@ atau API berbayar. Cukup buka `index.html` di browser.
 | 02 | Beranda | `#home` | Sapaan, hero foto, countdown ulang tahun, hitungan hari bersama, kartu navigasi, progres penjelajahan, carousel foto favorit, catatan tulisan tangan |
 | 03 | Galeri Kamu: "Potret Kesayanganku" | `#memories` | Foto-foto pasangan dalam grid polaroid dengan ukuran bervariasi, washi tape & stiker, chip filter, lightbox (prev/next, swipe, keyboard, Esc) |
 | 04 | Detail Foto | `#memory/<id>` | Foto besar + thumbnail, judul, tanggal, asal foto, cerita, sticky note, favorit (♡), "Foto lainnya", tombol Berikutnya/Galeri |
-| 05 | Momen Kecil | `#moments` | Timeline vertikal dengan polaroid & stiker, statistik hari bersama |
-| 06 | Alasan Aku Sayang Kamu | `#reasons` | 12 kartu yang bisa dibalik (flip), ledakan hati, progres, tombol "Kejutkan aku", confetti saat semua terbuka |
-| 07 | Suratku | `#letter` | Amplop terbuka, kertas surat bergaris, efek typewriter, "Tampilkan semua", "Baca lagi" |
-| 08 | Kejutan Ulang Tahun | `#surprise` | Kado bergetar & tutupnya terbang, confetti, hati & bintang, pesan, foto, kartu hadiah, tautan ke Misi/Kue/Hadiah |
-| 09 | Misi Ulang Tahun | `#quest` | Mini treasure hunt 3 tahap: objek tersembunyi, trivia ringan, puzzle foto; 3 token + progress + final unlock |
-| 10 | Kue Ulang Tahun | `#cake` | Kue dengan lilin menyala, Buat Permohonan, Tiup Lilinnya (tombol, tanpa mikrofon), confetti + ucapan, nyalakan lagi |
-| 11 | Hadiah Ulang Tahunmu | `#gifts` | 4 kotak hadiah (pesan lucu, foto, voice note, surat final), animasi buka, bisa dibuka ulang; hadiah terakhir terbuka setelah Misi selesai |
+| 05 | Alasan Aku Sayang Kamu | `#reasons` | 12 kartu yang bisa dibalik (flip), ledakan hati, progres, tombol "Kejutkan aku", confetti saat semua terbuka |
+| 06 | Suratku | `#letter` | Amplop terbuka, kertas surat bergaris, efek typewriter, "Tampilkan semua", "Baca lagi" |
+| 07 | Kejutan Ulang Tahun | `#surprise` | Kado bergetar & tutupnya terbang, confetti, hati & bintang, pesan, foto, kartu hadiah, tautan ke Misi/Kue/Hadiah |
+| 08 | Misi Ulang Tahun | `#quest` | Mini treasure hunt 3 tahap: objek tersembunyi, trivia ringan, puzzle foto; 3 token + progress + final unlock |
+| 09 | Kue Ulang Tahun | `#cake` | Kue dengan lilin menyala, Buat Permohonan, Tiup Lilinnya (tombol, tanpa mikrofon), confetti + ucapan, nyalakan lagi |
+| 10 | Hadiah Ulang Tahunmu | `#gifts` | 4 kotak hadiah (pesan lucu, foto, voice note, surat final), animasi buka, bisa dibuka ulang; hadiah terakhir terbuka setelah Misi selesai |
 
 Misi, Kue, dan Hadiah dibuka dari kartu di grid **Buka halaman** (Beranda) dan dari tautan
 **Tiup lilinnya · Buka hadiahmu · Misi Ulang Tahun** di halaman Kejutan.
 
-Bottom navigation tetap 5 menu; di halaman Misi, Kue, dan Hadiah, menu **Kejutan** yang aktif.
+Bottom navigation berisi 4 menu; di halaman Misi, Kue, dan Hadiah, menu **Kejutan** yang aktif.
 
-Fitur global: bottom navigation (Beranda · Galeri · Momen · Surat · Kejutan), transisi
+Fitur global: bottom navigation (Beranda · Galeri · Surat · Kejutan), transisi
 antarhalaman, scroll reveal, indikator progres scroll di atas layar, tombol kembali,
 pemutar musik (play/pause), dukungan safe-area iPhone, dan mode `prefers-reduced-motion`.
 
@@ -106,9 +105,7 @@ Tambah atau hapus item sesuka hati; galeri, carousel di Beranda, dan jumlah foto
 Tambahkan `featured: true` pada item tertentu untuk memilih yang tampil di "Foto favoritku".
 **Isi galeri saat ini adalah contoh** — ganti foto dan kata-katanya dengan milikmu.
 
-### Timeline, alasan, surat, kejutan
-- `moments`: tanggal, judul, foto, cerita, `sticker` (heart, star, flower, sparkles, gift…).
-  Isi `date: "today"` untuk otomatis memakai tanggal hari ini.
+### Alasan, surat, kejutan
 - `reasons`: `icon`, `title`, `description` (minimal 12 alasan sudah disediakan).
   Ikon yang tersedia: heart, smile, sun, coffee, moon, flower, star, sparkles, book,
   music, shield, feather, camera, gift.
@@ -139,7 +136,7 @@ Progres disimpan di browser penerima memakai penyimpanan yang sama dengan fitur 
 
 | Tahap | Cara main | Pengaturan |
 |---|---|---|
-| 1 · Benda Tersembunyi | Ikon kecil yang berkelip di salah satu halaman. Ketuk untuk mendapat token 1. Tombol **Tunjukkan tempatnya** membuka halamannya dan menyorot ikonnya. | `hiddenObject.page` (`home`, `memories`, `moments`, `reasons`, `letter`, `surprise`), `icon`, `hint`, `foundMessage` |
+| 1 · Benda Tersembunyi | Ikon kecil yang berkelip di salah satu halaman. Ketuk untuk mendapat token 1. Tombol **Tunjukkan tempatnya** membuka halamannya dan menyorot ikonnya. | `hiddenObject.page` (`home`, `memories`, `reasons`, `letter`, `surprise`), `icon`, `hint`, `foundMessage` |
 | 2 · Kuis Ulang Tahun | Beberapa pertanyaan pilihan ganda. Jawaban salah hanya dinonaktifkan ("Hampir! Coba yang lain"), tanpa skor atau hukuman. | `trivia.questions` |
 | 3 · Puzzle Mini | Foto dipotong 3×3. Ketuk dua potongan untuk menukarnya sampai gambar utuh. | `puzzle.image`, `puzzle.grid` (2–4), `puzzle.intro` |
 

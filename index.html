@@ -103,7 +103,7 @@
           <section class="section reveal" aria-labelledby="exploreTitle">
             <div class="section__head">
               <h2 class="section__title" id="exploreTitle">Buka halaman</h2>
-              <p class="section__meta"><span id="journeyCount">0</span>/6 dijelajahi</p>
+              <p class="section__meta"><span id="journeyCount">0</span>/5 dijelajahi</p>
             </div>
             <div class="journey" aria-hidden="true"><span id="journeyBar"></span></div>
             <div class="explore-grid">
@@ -112,20 +112,17 @@
                 <span class="explore-card__title">Galeri Kamu</span>
                 <span class="explore-card__meta" id="exploreMemoriesMeta">foto</span>
               </a>
-              <a class="explore-card explore-card--moments" href="#moments">
-                <span class="explore-card__icon"><i data-icon="clock"></i></span>
-                <span class="explore-card__title">Momen Kecil</span>
-                <span class="explore-card__meta">perjalanan kita</span>
-              </a>
               <a class="explore-card explore-card--reasons" href="#reasons">
                 <span class="explore-card__icon"><i data-icon="heart"></i></span>
                 <span class="explore-card__title">Alasan Aku Sayang Kamu</span>
                 <span class="explore-card__meta" id="exploreReasonsMeta">alasan</span>
               </a>
-              <a class="explore-card explore-card--letter" href="#letter">
+              <a class="explore-card explore-card--letter explore-card--full" href="#letter">
                 <span class="explore-card__icon"><i data-icon="mail"></i></span>
-                <span class="explore-card__title">Suratku</span>
-                <span class="explore-card__meta">tersegel untukmu</span>
+                <span>
+                  <span class="explore-card__title">Suratku</span>
+                  <span class="explore-card__meta">tersegel untukmu</span>
+                </span>
               </a>
               <a class="explore-card explore-card--surprise explore-card--wide" href="#surprise">
                 <span class="explore-card__icon"><i data-icon="gift"></i></span>
@@ -223,32 +220,6 @@
         <div class="action-bar">
           <a class="btn btn--ghost" href="#memories"><i data-icon="grid"></i> Galeri</a>
           <a class="btn btn--primary" id="detailNext" href="#memories" aria-label="Foto berikutnya">Berikutnya <i data-icon="arrowRight"></i></a>
-        </div>
-      </section>
-
-      <!-- ============ 05 · LITTLE MOMENTS ============ -->
-      <section class="screen screen--moments" id="screen-moments" data-route="moments" aria-label="Momen kecil" hidden>
-        <header class="app-header">
-          <button class="icon-btn" type="button" data-back aria-label="Kembali"><i data-icon="chevronLeft"></i></button>
-          <p class="app-header__title">Lini Masa</p>
-          <span class="app-header__spacer"></span>
-        </header>
-        <div class="screen__body">
-          <div class="page-intro page-intro--center reveal">
-            <h1 class="page-title">Momen <em>Kecil</em></h1>
-            <p class="page-sub">Kisah kita, satu momen kecil demi satu.</p>
-            <div class="stat-row">
-              <div class="stat"><strong id="momentsDays">0</strong><span>hari bersama</span></div>
-              <div class="stat"><strong id="momentsCount">0</strong><span>momen</span></div>
-              <div class="stat"><strong>∞</strong><span>yang akan datang</span></div>
-            </div>
-          </div>
-          <ol class="timeline" id="timeline"></ol>
-          <a class="cta-card reveal" href="#reasons">
-            <span class="cta-card__icon"><i data-icon="heart"></i></span>
-            <span><strong>Mau tahu kenapa?</strong><span>Baca alasan aku sayang kamu</span></span>
-            <i data-icon="arrowRight"></i>
-          </a>
         </div>
       </section>
 
@@ -511,7 +482,6 @@
     <nav class="bottom-nav" id="bottomNav" aria-label="Navigasi utama" hidden>
       <a class="bottom-nav__item" href="#home" data-nav="home"><i data-icon="home"></i><span>Beranda</span></a>
       <a class="bottom-nav__item" href="#memories" data-nav="memories"><i data-icon="images"></i><span>Galeri</span></a>
-      <a class="bottom-nav__item" href="#moments" data-nav="moments"><i data-icon="clock"></i><span>Momen</span></a>
       <a class="bottom-nav__item" href="#letter" data-nav="letter"><i data-icon="mail"></i><span>Surat</span></a>
       <a class="bottom-nav__item" href="#surprise" data-nav="surprise"><i data-icon="gift"></i><span>Kejutan</span></a>
     </nav>
