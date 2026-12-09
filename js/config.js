@@ -27,7 +27,7 @@ window.BIRTHDAY_CONFIG = {
   /* ---------- Tanggal penting ---------- */
   birthday: "1999-12-17",       // tanggal lahir; tahunnya dipakai untuk menghitung umur
   showAge: true,                // tampilkan "menuju 27" di dashboard
-  firstMet: "2023-02-14",       // tanggal pertama kenal / mulai ngobrol / jadian
+  firstMet: "2026-03-22",       // tanggal pertama kenal / mulai ngobrol / jadian
 
   /* ---------- Halaman pembuka ---------- */
   intro: {
