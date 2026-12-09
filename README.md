@@ -80,7 +80,7 @@ partner:  { name: "Dyah Nuriah Kusumawati", nickname: "Kestin", photo: "assets/i
 sender:   { name: "Farelie" },
 birthday: "1999-12-17",   // YYYY-MM-DD (tahun dipakai untuk "menuju 27")
 showAge:  true,           // false = sembunyikan umur
-firstMet: "2023-02-14",   // tanggal pertama kenal, untuk "1.359 hari bersama"
+firstMet: "2026-03-22",   // tanggal pertama kenal, untuk "… hari bersama"
 ```
 
 ### Mengganti foto
