@@ -40,7 +40,7 @@ window.BIRTHDAY_CONFIG = {
   home: {
     greeting: "Halo, yang lagi ulang tahun",     // sapaan kecil di header
     headline: "Selamat Ulang Tahun, Orang Favoritku",
-    heroPhoto: "assets/images/hero.svg",
+    heroPhoto: "assets/images/kestin-foto-utama.jpg",
     heroCaption: "orang yang paling sering bikin aku senyum",
     note: "Aku bikin buku kecil ini biar kamu bisa bawa sedikit cerita kita ke mana aja. Bukanya pelan-pelan aja ya, satu-satu, soalnya semua halamannya tentang kamu."
   },
