@@ -141,7 +141,7 @@
     var box = document.getElementById("questTrivia");
     if (!box) return;
     if (has(2)) {
-      box.innerHTML = '<p class="quest-done-note">' + Icons.svg("check") + " Semua terjawab, token 2 terkumpul.</p>";
+      box.innerHTML = '<p class="quest-done-note">' + Icons.svg("check") + " Semua udah kejawab, token kedua udah kamu dapat.</p>";
       return;
     }
     if (!has(1)) {
@@ -237,7 +237,7 @@
     });
     html += "</div>";
     html += done
-      ? '<p class="quest-done-note">' + Icons.svg("check") + " Gambarnya sudah utuh, token 3 terkumpul.</p>"
+      ? '<p class="quest-done-note">' + Icons.svg("check") + " Gambarnya udah utuh lagi, token ketiga udah kamu dapat.</p>"
       : '<p class="puzzle__hint">' + U.esc((Q.puzzle || {}).intro || "Ketuk dua potongan buat nuker posisinya.") + "</p>";
     box.innerHTML = html;
     // set the artwork through the DOM (safe for any file name)

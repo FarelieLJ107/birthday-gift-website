@@ -248,7 +248,7 @@ window.BIRTHDAY_CONFIG = {
       questions: []
     },
     puzzle: {
-      image: "assets/images/hero.svg",   // foto untuk puzzle (persegi lebih bagus)
+      image: "assets/images/puzzle-foto.jpg",   // foto untuk puzzle (persegi lebih bagus)
       grid: 3,                           // 3 = 3×3 kotak (boleh 2 sampai 4)
       intro: "Ketuk dua potongan buat nuker posisinya, terus lanjut sampai gambarnya utuh lagi."
     },
