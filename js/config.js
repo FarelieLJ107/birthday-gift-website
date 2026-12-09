@@ -216,7 +216,7 @@ window.BIRTHDAY_CONFIG = {
     subtitle: "Kamu udah sampai di halaman terakhir.",
     button: "Buka Kadonya",
     message: "Selamat ulang tahun, Kestin! Makasih udah jadi bagian paling indah di hidupku, walaupun dari jauh. Semoga setahun ke depan isinya banyak cerita kita, dan semoga tahun ini kita akhirnya ketemu.",
-    photo: "assets/images/surprise-photo.svg",
+    photo: "assets/images/kestin-kejutan.jpg",
     giftTitle: "Kadomu",
     giftDescription: "Kupon Hari Pertama Kita. Pas kita akhirnya ketemu nanti, hari itu punya kamu sepenuhnya: mau ke mana, makan apa, ngapain aja, kamu yang atur. Aku tinggal datang.",
     giftNote: "berlaku selamanya, termasuk satu pelukan yang udah kelamaan ketunda"
