@@ -25,11 +25,11 @@
     el.done.hidden = s !== "done";
     el.wishtext.hidden = !(s === "wishing" || s === "ready");
     var msg = {
-      lit: "Lilinnya sudah menyala. Buat permohonan dulu ✨",
-      wishing: K.wishMessage || "Pejamkan mata dan buat permohonan…",
-      ready: K.wishHint || "Kalau sudah siap, tiup lilinnya.",
+      lit: "Lilinnya udah nyala. Bikin permohonan dulu ✨",
+      wishing: K.wishMessage || "Tutup mata dulu, terus bikin permohonan…",
+      ready: K.wishHint || "Kalau udah siap, tiup lilinnya.",
       blowing: "Fuuuuh…",
-      done: "Semua lilin sudah padam. Selamat ulang tahun!"
+      done: "Lilinnya udah padam semua. Selamat ulang tahun!"
     }[s];
     el.status.textContent = msg;
   }
@@ -47,10 +47,10 @@
   function makeWish() {
     if (el.stage.dataset.state !== "lit") return;
     setState("wishing");
-    U.setText("cakeMomentText", K.wishMessage || "Pejamkan mata dan buat permohonan…");
+    U.setText("cakeMomentText", K.wishMessage || "Tutup mata dulu, terus bikin permohonan…");
     U.setText("cakeMomentHint", "");
     later(function () {
-      U.setText("cakeMomentHint", K.wishHint || "Kalau sudah siap, tiup lilinnya.");
+      U.setText("cakeMomentHint", K.wishHint || "Kalau udah siap, tiup lilinnya.");
       setState("ready");
       el.blow.focus({ preventScroll: true });
     }, 2600);

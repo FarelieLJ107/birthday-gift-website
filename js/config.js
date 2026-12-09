@@ -31,9 +31,9 @@ window.BIRTHDAY_CONFIG = {
 
   /* ---------- Halaman pembuka ---------- */
   intro: {
-    title: "Sebuah Kejutan Kecil Untukmu",
-    subtitle: "Seseorang membuat sesuatu yang istimewa khusus untukmu.",
-    button: "Buka Hadiahmu"
+    title: "Ada Kejutan Kecil Buat Kamu",
+    subtitle: "Ada yang diam-diam nyiapin ini khusus buat kamu.",
+    button: "Buka Hadiahnya"
   },
 
   /* ---------- Dashboard ---------- */
@@ -41,8 +41,8 @@ window.BIRTHDAY_CONFIG = {
     greeting: "Halo, yang lagi ulang tahun",     // sapaan kecil di header
     headline: "Selamat Ulang Tahun, Orang Favoritku",
     heroPhoto: "assets/images/hero.svg",
-    heroCaption: "hal terbaik yang pernah terjadi dalam hidupku",
-    note: "Aku membuat buku kecil ini supaya kamu bisa membawa sepotong cerita kita ke mana pun kamu pergi. Pelan-pelan saja, buka setiap halamannya, dan ingat: setiap halaman ini tentang kamu."
+    heroCaption: "orang yang paling sering bikin aku senyum",
+    note: "Aku bikin buku kecil ini biar kamu bisa bawa sedikit cerita kita ke mana aja. Bukanya pelan-pelan aja ya, satu-satu, soalnya semua halamannya tentang kamu."
   },
 
   /* ---------- Musik latar ----------
@@ -50,9 +50,9 @@ window.BIRTHDAY_CONFIG = {
   music: {
     src: "assets/music/our-song.mp3",
     title: "Lagu Kita",
-    artist: "untukmu, selalu",
+    artist: "buat kamu, selalu",
     fallbackMelody: true,        // true = mainkan melodi music box jika file tidak ada
-    playOnGiftOpen: true         // true = musik mulai saat tombol "Buka Hadiahmu" ditekan
+    playOnGiftOpen: true         // true = musik mulai saat tombol "Buka Hadiahnya" ditekan
   },
 
   /* ---------- Galeri Kamu: "Potret Kesayanganku" (galeri + halaman detail) ----------
@@ -180,49 +180,49 @@ window.BIRTHDAY_CONFIG = {
      icon: heart | smile | sun | coffee | moon | flower | star | sparkles |
            book | music | shield | feather | camera | gift | clock                     */
   reasons: [
-    { icon: "smile",    title: "Senyummu",                  description: "Senyummu sederhana, tapi selalu berhasil bikin aku lupa sama semua yang lagi kupikirin." },
-    { icon: "sparkles", title: "Tawamu",                    description: "Dengar kamu ketawa, walau cuma lewat layar, sudah cukup bikin hariku terasa lebih ringan." },
-    { icon: "camera",   title: "Kamu yang ceria",           description: "Di depanku kamu nggak pernah jaim. Sisi lucu dan konyolmu itu yang bikin aku makin sayang." },
-    { icon: "moon",     title: "Kamu selalu ada",           description: "Sejauh apa pun jarak kita, kamu tetap menyempatkan waktu buat video call dan menemaniku." },
-    { icon: "sun",      title: "Kabar darimu",              description: "Satu pesan atau satu foto darimu di pagi hari sudah cukup jadi alasanku semangat menjalani hari." },
-    { icon: "flower",   title: "Cantik dengan caramu",      description: "Pakai helm atau dengan poni berantakan sekalipun, kamu tetap cantik di mataku." },
-    { icon: "heart",    title: "Perhatianmu",               description: "Kamu selalu menyayangiku, menyemangatiku, dan mengkhawatirkanku. Setiap kali kamu begitu, capek, lelah, dan letihku langsung hilang seketika." },
-    { icon: "feather",  title: "Kamu apa adanya",           description: "Kamu nggak pernah berpura-pura di depanku. Kamu tampil apa adanya, dan justru itu yang paling kusuka." },
-    { icon: "clock",    title: "Kamu selalu ngabarin",      description: "Pagi atau malam, kamu selalu menyempatkan diri buat ngabarin aku. Hal kecil yang berarti besar buatku." },
-    { icon: "book",     title: "Galeriku penuh kamu",       description: "Galeriku penuh fotomu, dan setiap fotonya selalu bikin aku kangen." },
-    { icon: "shield",   title: "Kamu terima aku apa adanya", description: "Kamu menyukaiku apa adanya dan menerima semua kekuranganku. Terima kasih sudah mau bersamaku yang masih banyak kurangnya ini." },
-    { icon: "sparkles", title: "Karena kamu adalah kamu",   description: "Nggak ada alasan yang cukup besar buat ini. Cuma kamu, seutuhnya, selalu." }
+    { icon: "smile",    title: "Senyummu",                  description: "Senyummu tuh simpel, tapi tiap lihat, aku langsung lupa tadi lagi mikirin apa." },
+    { icon: "sparkles", title: "Tawamu",                    description: "Dengar kamu ketawa, walaupun cuma lewat layar HP, hariku langsung kerasa lebih enteng." },
+    { icon: "camera",   title: "Kamu yang ceria",           description: "Kamu nggak pernah jaim di depanku, dan sisi konyolmu itu malah bikin aku makin sayang." },
+    { icon: "moon",     title: "Kamu selalu ada",           description: "Jarak kita jauh, tapi kamu tetap nyempetin video call buat nemenin aku." },
+    { icon: "sun",      title: "Kabar darimu",              description: "Satu pesan atau foto darimu pagi-pagi udah cukup bikin aku semangat seharian." },
+    { icon: "flower",   title: "Cantik dengan caramu",      description: "Lagi pakai helm atau poninya lagi berantakan, kamu tetap cantik buatku." },
+    { icon: "heart",    title: "Perhatianmu",               description: "Kamu selalu sayang sama aku, nyemangatin aku, sampai khawatirin aku juga. Tiap kamu kayak gitu, capek, lelah, sama letihku langsung hilang seketika." },
+    { icon: "feather",  title: "Kamu apa adanya",           description: "Kamu nggak pernah pura-pura jadi orang lain di depanku, dan itu yang paling aku suka dari kamu." },
+    { icon: "clock",    title: "Kamu selalu ngabarin",      description: "Pagi atau malam, kamu selalu nyempetin ngabarin aku, dan aku selalu seneng tiap ada kabar darimu." },
+    { icon: "book",     title: "Galeriku penuh kamu",       description: "Galeri HP-ku isinya kamu semua, dan tiap kubuka aku jadi kangen." },
+    { icon: "shield",   title: "Kamu terima aku apa adanya", description: "Kamu suka aku apa adanya dan nerima semua kekuranganku. Makasih ya udah mau sama aku yang masih banyak kurangnya ini." },
+    { icon: "sparkles", title: "Karena kamu ya kamu",       description: "Yang ini nggak ada penjelasannya, aku sayang aja sama kamu." }
   ],
 
   /* ---------- Suratku ---------- */
   letter: {
-    title: "Surat Khusus Untukmu",
-    subtitle: "Disegel dengan cinta, hanya untuk dibuka olehmu.",
-    button: "Buka Suratku",
+    title: "Surat Buat Kamu",
+    subtitle: "Cuma kamu yang boleh buka surat ini.",
+    button: "Buka Suratnya",
     greeting: "Kestin sayang,",
     paragraphs: [
-      "Selamat ulang tahun, sayang. Aku sudah menulis ulang surat ini lebih sering dari yang ingin kuakui, karena tidak ada kata yang terasa cukup besar untukmu.",
-      "Terima kasih untuk setiap hari biasa yang kamu ubah menjadi sesuatu yang ingin kuingat. Untuk kesabaranmu, tawamu, obrolan tengah malam, dan pagi-pagi yang tenang.",
-      "Semoga tahun ini lembut padamu. Semoga tahun ini memberimu semua yang sudah berani kamu harapkan, dan semoga aku bisa ada tepat di sampingmu untuk semuanya.",
-      "Di mana pun kita berada dan sesibuk apa pun hidup nanti, tolong ingat ini: kamu sangat, sangat dicintai."
+      "Selamat ulang tahun, sayang. Surat ini udah kutulis ulang lebih sering dari yang mau kuakui, soalnya rasanya nggak ada kata-kata yang cukup buat kamu.",
+      "Makasih ya, gara-gara kamu hari-hari biasaku jadi hari yang pengen aku inget terus. Makasih juga buat sabarmu, ketawamu, obrolan kita tengah malam, sama pagi-pagi yang tenang.",
+      "Semoga tahun ini baik sama kamu, semua yang kamu harapin pelan-pelan kesampaian, dan aku bisa ada di sebelahmu pas semua itu kejadian.",
+      "Nanti kita lagi di mana pun dan sesibuk apa pun, tolong inget satu hal ini: aku sayang banget sama kamu."
     ],
-    closing: "Selamanya milikmu,",
+    closing: "Punyamu, selamanya,",
     signature: "Farelie"
   },
 
   /* ---------- Kejutan Ulang Tahun ---------- */
   surprise: {
-    title: "Satu Kejutan Terakhir",
-    subtitle: "Kamu sudah sampai di halaman paling akhir.",
-    button: "Buka Kadomu",
-    message: "Selamat ulang tahun, Kestin! Terima kasih sudah menjadi bagian terindah dalam hidupku, walau dari jauh. Ini baru awal dari satu tahun lagi yang penuh dengan kita, dan semoga jadi tahun kita akhirnya bertemu.",
+    title: "Satu Kejutan Lagi",
+    subtitle: "Kamu udah sampai di halaman terakhir.",
+    button: "Buka Kadonya",
+    message: "Selamat ulang tahun, Kestin! Makasih udah jadi bagian paling indah di hidupku, walaupun dari jauh. Semoga setahun ke depan isinya banyak cerita kita, dan semoga tahun ini kita akhirnya ketemu.",
     photo: "assets/images/surprise-photo.svg",
     giftTitle: "Kadomu",
-    giftDescription: "Kupon Hari Pertama Kita: saat kita akhirnya bertemu, hari itu sepenuhnya milikmu. Kamu yang pilih tempat, makanan, dan rencananya. Aku tinggal datang.",
-    giftNote: "berlaku selamanya, termasuk satu pelukan yang sudah lama tertunda"
+    giftDescription: "Kupon Hari Pertama Kita. Pas kita akhirnya ketemu nanti, hari itu punya kamu sepenuhnya: mau ke mana, makan apa, ngapain aja, kamu yang atur. Aku tinggal datang.",
+    giftNote: "berlaku selamanya, termasuk satu pelukan yang udah kelamaan ketunda"
   },
 
-  /* ---------- Misi Ulang Tahun: perburuan harta karun mini (3 token) ----------
+  /* ---------- Misi Ulang Tahun: berburu harta karun kecil-kecilan (3 token) ----------
      Quest 1  hiddenObject : ikon kecil tersembunyi di salah satu halaman.
                              page: "home" | "memories" | "reasons" | "letter"
                              icon: "star" | "heart" | "gift" | "sparkles" | "flower"
@@ -236,33 +236,33 @@ window.BIRTHDAY_CONFIG = {
   quest: {
     enabled: true,
     title: "Misi Ulang Tahun",
-    subtitle: "Tiga tantangan kecil, tiga token, satu hadiah terakhir.",
+    subtitle: "Ada tiga tantangan kecil. Tiap beres satu kamu dapat token, dan kalau tokennya udah lengkap, hadiah terakhirnya kebuka.",
     hiddenObject: {
       page: "reasons",
       icon: "star",
-      hint: "Ada bintang kecil yang bersembunyi di halaman Alasan Aku Sayang Kamu. Lihat baik-baik ✨",
-      foundMessage: "Ketemu! Token 1 jadi milikmu."
+      hint: "Ada bintang kecil ngumpet di halaman Alasan Aku Sayang Kamu. Coba cari pelan-pelan ✨",
+      foundMessage: "Ketemu! Token pertama buat kamu."
     },
     trivia: {
-      intro: "Cuma buat seru-seruan. Tidak ada orang yang salah di sini, paling cuma jawabannya.",
+      intro: "Santai aja, ini cuma buat seru-seruan. Salah jawab juga nggak apa-apa, tinggal coba lagi.",
       questions: []
     },
     puzzle: {
       image: "assets/images/hero.svg",   // foto untuk puzzle (persegi lebih bagus)
       grid: 3,                           // 3 = 3×3 kotak (boleh 2 sampai 4)
-      intro: "Ketuk dua potongan untuk menukarnya sampai gambarnya utuh lagi."
+      intro: "Ketuk dua potongan buat nuker posisinya, terus lanjut sampai gambarnya utuh lagi."
     },
-    completeMessage: "Ketiga token sudah terkumpul. Hadiah terakhirmu sudah terbuka!"
+    completeMessage: "Tiga token udah kamu kumpulin semua, hadiah terakhirmu sekarang kebuka!"
   },
 
   /* ---------- Kue Ulang Tahun Interaktif ---------- */
   cake: {
     enabled: true,
     candles: 3,                          // jumlah lilin (1 sampai 9)
-    wishMessage: "Pejamkan mata dan buat permohonan…",
-    wishHint: "Pelan-pelan saja. Kalau sudah siap, tiup lilinnya.",
+    wishMessage: "Tutup mata dulu, terus bikin permohonan…",
+    wishHint: "Nggak usah buru-buru. Kalau udah siap, tiup lilinnya.",
     celebrationTitle: "Selamat Ulang Tahun!",
-    celebrationMessage: "Semoga setiap permohonan yang baru saja kamu buat menemukan jalannya padamu."
+    celebrationMessage: "Semoga semua yang barusan kamu minta beneran kesampaian."
   },
 
   /* ---------- Koleksi Hadiah Ulang Tahun ----------
@@ -274,14 +274,14 @@ window.BIRTHDAY_CONFIG = {
   gifts: {
     enabled: true,
     title: "Hadiah Ulang Tahunmu",
-    subtitle: "Empat kotak kecil. Buka dengan urutan apa pun, kecuali yang terakhir.",
+    subtitle: "Ada empat kotak kecil. Boleh dibuka acak, cuma yang terakhir harus nunggu dulu.",
     items: [
       {
         id: "funny",
         type: "message",
         label: "Sesuatu yang konyol",
         title: "Hadiah Penuh Kekonyolan",
-        message: "Peringatan: kotak ini berisi 100% kasih sayang, 0% kalori, dan tidak bisa dikembalikan.",
+        message: "Peringatan: kotak ini isinya 100% sayang, 0% kalori, dan nggak bisa dikembaliin.",
         insideJoke: "",
         note: "ketawa dulu, tanya belakangan"
       },
@@ -290,7 +290,7 @@ window.BIRTHDAY_CONFIG = {
         type: "photos",
         label: "Kenangan digital",
         title: "Kotak Kenangan Kecil",
-        message: "Beberapa foto kamu yang selalu ingin kulihat lagi.",
+        message: "Foto-foto kamu yang nggak pernah bosen aku lihat.",
         photos: [
           { src: "assets/images/kestin-senyum-favorit.jpg", caption: "Senyum Favoritku" },
           { src: "assets/images/kestin-tawa-video-call.jpg", caption: "Tawa yang Tertangkap Kamera" },
@@ -302,19 +302,19 @@ window.BIRTHDAY_CONFIG = {
         type: "audio",
         label: "Tekan putar",
         title: "Pesan Suara Untukmu",
-        message: "Cari tempat yang tenang dan besarkan volumenya.",
+        message: "Cari tempat yang sepi dulu, terus gedein volumenya.",
         audio: "assets/audio/birthday-message.mp3",
-        missingMessage: "Pesan suaranya masih direkam, coba lagi nanti ya ♡"
+        missingMessage: "Pesan suaranya masih direkam, nanti cek lagi ya ♡"
       },
       {
         id: "final",
         type: "letter",
         label: "Hadiah terakhir",
         title: "Satu Hal Kecil Terakhir",
-        message: "Kamu sudah menemukan setiap token, menyelesaikan setiap puzzle, dan membuka setiap kotak. Tapi hadiah yang sebenarnya buatku adalah bisa merayakanmu, hari ini dan setiap tahun setelahnya.",
+        message: "Semua token udah kamu temuin dan semua kotaknya udah kebuka. Buatku sendiri, bisa ngerayain ulang tahunmu hari ini dan tiap tahun setelahnya itu udah jadi hadiah.",
         signature: "",                   // kosong = pakai sender.name
         requiresQuest: true,
-        lockedMessage: "Hadiah ini terbuka setelah kamu menyelesaikan Misi Ulang Tahun."
+        lockedMessage: "Yang ini baru kebuka kalau Misi Ulang Tahun udah kamu selesaiin."
       }
     ]
   }

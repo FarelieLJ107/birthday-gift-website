@@ -38,7 +38,7 @@
   function boxHTML(g) {
     var num = String(g.index + 1).padStart(2, "0");
     var state = isLocked(g) ? "locked" : isOpened(g) ? "opened" : "closed";
-    var statusText = state === "locked" ? "Terkunci" : state === "opened" ? "Sudah dibuka · ketuk untuk buka lagi" : "Ketuk untuk membuka";
+    var statusText = state === "locked" ? "Terkunci" : state === "opened" ? "Udah dibuka · ketuk buat buka lagi" : "Ketuk buat buka";
     return '<button type="button" class="gift-box gift-box--' + (g.index % 4) + " is-" + state + '" data-id="' + U.esc(g.id) + '"' +
       ' aria-label="Hadiah ' + num + ": " + U.esc(g.label || g.title || "") + ", " + statusText + '">' +
       '<span class="gift-box__art" aria-hidden="true">' +
@@ -59,7 +59,7 @@
     var lockedOne = items.filter(isLocked)[0];
     var hint = document.getElementById("giftQuestHint");
     if (hint) hint.hidden = !lockedOne;
-    if (lockedOne) U.setText("giftQuestHintText", lockedOne.lockedMessage || "Hadiah terakhir terbuka setelah Misi Ulang Tahun selesai.");
+    if (lockedOne) U.setText("giftQuestHintText", lockedOne.lockedMessage || "Hadiah terakhir baru kebuka setelah Misi Ulang Tahun selesai.");
     var meta = document.getElementById("exploreGiftsMeta");
     if (meta) meta.textContent = opened.filter(function (id) { return items.some(function (g) { return g.id === id; }); }).length + "/" + items.length + " dibuka";
   }
@@ -89,7 +89,7 @@
       h += '<div class="gift-audio">' +
         '<span class="gift-audio__icon" aria-hidden="true">' + Icons.svg("volume") + "</span>" +
         '<audio class="gift-audio__player" controls preload="metadata"></audio>' +
-        '<p class="gift-audio__missing hand" hidden>' + U.esc(g.missingMessage || "Pesan suaranya sedang dalam perjalanan ♡") + "</p>" +
+        '<p class="gift-audio__missing hand" hidden>' + U.esc(g.missingMessage || "Pesan suaranya masih di jalan ♡") + "</p>" +
         "</div>";
     } else { // letter / final gift
       h += '<article class="gift-letter"><p class="hand">' + U.esc(g.message || "") + "</p>" +
@@ -117,7 +117,7 @@
     audioEl.addEventListener("error", showMissing);
     audioEl.addEventListener("play", function () {
       // let the voice note be heard: pause the background music (it isn't auto-resumed)
-      if (window.Music && Music.isPlaying()) { Music.pause(); U.toast("Musik latar dijeda untuk pesan suara"); }
+      if (window.Music && Music.isPlaying()) { Music.pause(); U.toast("Musik latar dijeda dulu buat pesan suara"); }
     });
     audioEl.src = g.audio;
   }
@@ -145,7 +145,7 @@
     if (!g) return;
     if (isLocked(g)) {
       b.classList.remove("is-denied"); void b.offsetWidth; b.classList.add("is-denied");
-      U.toast(g.lockedMessage || "Selesaikan Misi Ulang Tahun untuk membuka yang ini ♡", 3000);
+      U.toast(g.lockedMessage || "Selesaiin Misi Ulang Tahun dulu buat buka yang ini ♡", 3000);
       return;
     }
     var first = !isOpened(g);
