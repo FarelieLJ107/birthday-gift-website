@@ -49,8 +49,8 @@ window.BIRTHDAY_CONFIG = {
      Musik TIDAK diputar otomatis; penerima menekan tombol musik dulu. */
   music: {
     src: "assets/music/our-song.mp3",
-    title: "Lagu Kita",
-    artist: "buat kamu, selalu",
+    title: "Happy Birthday",
+    artist: "Tipe-X",
     fallbackMelody: true,        // true = mainkan melodi music box jika file tidak ada
     playOnGiftOpen: true         // true = musik mulai saat tombol "Buka Hadiahnya" ditekan
   },
