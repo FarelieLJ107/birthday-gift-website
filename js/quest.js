@@ -68,13 +68,13 @@
     var b = document.createElement("button");
     b.type = "button";
     b.className = "quest-hidden";
-    b.setAttribute("aria-label", "Benda kecil tersembunyi, ketuk untuk mengambilnya");
+    b.setAttribute("aria-label", "Benda kecil yang ngumpet, ketuk buat ambil");
     b.innerHTML = Icons.svg(icon);
     b.addEventListener("click", function (e) {
       if (!award(1)) return;
       Anim.burst(e.clientX || 0, e.clientY || 0, { count: 12 });
       b.classList.add("is-found");
-      U.toast(cfg.foundMessage || "Ketemu! Token 1 jadi milikmu.", 3000);
+      U.toast(cfg.foundMessage || "Ketemu! Token pertama buat kamu.", 3000);
       setTimeout(function () { b.remove(); }, 700);
     });
     host.appendChild(b);
@@ -110,7 +110,7 @@
       var right = U.formatDate(met);
       var near = [37, -61, 120].map(function (d) { return U.formatDate(new Date(met.getFullYear(), met.getMonth(), met.getDate() + d)); });
       var o = uniq([right].concat(near)).slice(0, 3);
-      qs.push({ question: "Kapan kisah kita dimulai?", options: shuffle(o), answerText: right });
+      qs.push({ question: "Kita mulai kenal tanggal berapa?", options: shuffle(o), answerText: right });
     }
     // which album (tag) a photo from the gallery belongs to
     var mems = (C.memories || []).filter(function (m) { return m.title && m.tag; });
@@ -173,7 +173,7 @@
       trivia.busy = true;
       b.classList.add("is-right");
       U.$$("#questTrivia .trivia__opt").forEach(function (x) { x.disabled = true; });
-      fb.textContent = q.note || ["Betul! ♡", "Tepat sekali ✨", "Kamu kenal kita banget."][trivia.i % 3];
+      fb.textContent = q.note || ["Bener! ♡", "Pinter ✨", "Kamu hafal banget soal kita."][trivia.i % 3];
       Anim.burst(e.clientX, e.clientY, { count: 7 });
       setTimeout(function () {
         trivia.busy = false;
@@ -238,7 +238,7 @@
     html += "</div>";
     html += done
       ? '<p class="quest-done-note">' + Icons.svg("check") + " Gambarnya sudah utuh, token 3 terkumpul.</p>"
-      : '<p class="puzzle__hint">' + U.esc((Q.puzzle || {}).intro || "Ketuk dua potongan untuk menukarnya.") + "</p>";
+      : '<p class="puzzle__hint">' + U.esc((Q.puzzle || {}).intro || "Ketuk dua potongan buat nuker posisinya.") + "</p>";
     box.innerHTML = html;
     // set the artwork through the DOM (safe for any file name)
     var bg = "url(" + JSON.stringify(String(puzzle.src)) + ")";
@@ -330,9 +330,9 @@
 
     U.setText("questTitle", Q.title || "Misi Ulang Tahun");
     U.setText("questSubtitle", Q.subtitle || "");
-    U.setText("questHint", (Q.hiddenObject || {}).hint || "Ada sesuatu yang kecil bersembunyi di salah satu halaman.");
+    U.setText("questHint", (Q.hiddenObject || {}).hint || "Ada benda kecil yang ngumpet di salah satu halaman.");
     U.setText("questTriviaIntro", (Q.trivia || {}).intro || "");
-    U.setText("questComplete", Q.completeMessage || "Ketiga token sudah terkumpul!");
+    U.setText("questComplete", Q.completeMessage || "Tiga token udah kekumpul semua!");
 
     placeHidden();
     document.getElementById("questHintBtn").addEventListener("click", function () {
@@ -347,13 +347,13 @@
     document.getElementById("questTrivia").addEventListener("click", onTriviaClick);
     document.getElementById("questPuzzle").addEventListener("click", onPuzzleClick);
     document.getElementById("questReset").addEventListener("click", function () {
-      if (!window.confirm("Atur ulang Misi Ulang Tahun? Token akan dihapus (hadiah yang sudah dibuka tetap tercatat).")) return;
+      if (!window.confirm("Ulang Misi Ulang Tahun dari awal? Tokennya bakal dihapus, tapi hadiah yang udah kebuka tetap kecatat.")) return;
       reset();
       trivia = { qs: [], i: 0, busy: false };
       puzzle.order = [];
       placeHidden();
       renderTrivia(); renderPuzzle();
-      U.toast("Misi diatur ulang. Selamat berburu!");
+      U.toast("Misinya udah diulang. Selamat berburu lagi!");
     });
 
     listeners.push(function (s, newToken) {

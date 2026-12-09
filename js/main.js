@@ -15,9 +15,9 @@
      ====================================================================== */
   function initIntro() {
     var intro = C.intro || {};
-    U.setText("introTitle", intro.title || "Sebuah Kejutan Kecil Untukmu");
-    U.setText("introSubtitle", intro.subtitle || "Seseorang membuat sesuatu yang istimewa khusus untukmu.");
-    U.setText("openGiftLabel", intro.button || "Buka Hadiahmu");
+    U.setText("introTitle", intro.title || "Ada Kejutan Kecil Buat Kamu");
+    U.setText("introSubtitle", intro.subtitle || "Ada yang diam-diam nyiapin ini khusus buat kamu.");
+    U.setText("openGiftLabel", intro.button || "Buka Hadiahnya");
     U.setText("introTo", "untuk " + displayName);
     Anim.floatingHearts(document.getElementById("introHearts"), { count: 16 });
 
@@ -44,7 +44,7 @@
           gift.classList.remove("is-opening");
           wrap.classList.remove("is-leaving");
           busy = false;
-          if (!Music.isPlaying()) U.toast("Tips: ketuk ♪ di atas untuk memutar lagu kita", 3200);
+          if (!Music.isPlaying()) U.toast("Ketuk ♪ di atas kalau mau dengerin lagu kita", 3200);
         }, 520);
       }, total);
     }
@@ -170,7 +170,7 @@
           card.classList.add("is-read");
           progress();
           if (read.length === reasons.length) {
-            setTimeout(function () { Anim.confetti({ count: 90, y: 0.3 }); U.toast("Kamu sudah membuka semua alasannya ♡"); }, 500);
+            setTimeout(function () { Anim.confetti({ count: 90, y: 0.3 }); U.toast("Semua alasannya udah kamu buka ♡"); }, 500);
           }
         }
         var r = card.getBoundingClientRect();
@@ -201,9 +201,9 @@
   var letterTyper = null;
   function initLetter() {
     var L = C.letter || {};
-    U.setText("letterTitle", L.title || "Surat Khusus Untukmu");
+    U.setText("letterTitle", L.title || "Surat Buat Kamu");
     U.setText("letterSubtitle", L.subtitle || "");
-    U.setText("openLetterLabel", L.button || "Buka Suratku");
+    U.setText("openLetterLabel", L.button || "Buka Suratnya");
     var nb = U.nextBirthday(C.birthday);
     U.setText("letterDate", U.formatDate(nb.date));
 
@@ -272,13 +272,13 @@
      ====================================================================== */
   function initSurprise() {
     var S = C.surprise || {};
-    U.setText("surpriseTitle", S.title || "Satu Kejutan Terakhir");
+    U.setText("surpriseTitle", S.title || "Satu Kejutan Lagi");
     U.setText("surpriseSubtitle", S.subtitle || "");
-    U.setText("openPresentLabel", S.button || "Buka Kadomu");
+    U.setText("openPresentLabel", S.button || "Buka Kadonya");
     U.setText("surpriseName", displayName);
     U.setImg(document.getElementById("surprisePhoto"), S.photo, "Foto spesial untuk " + displayName);
     var nb = U.nextBirthday(C.birthday);
-    U.setText("surpriseAge", C.showAge !== false && nb.age > 0 ? "halo, " + nb.age + " ♡" : "satu tahun lagi bersamamu");
+    U.setText("surpriseAge", C.showAge !== false && nb.age > 0 ? "halo, " + nb.age + " ♡" : "satu tahun lagi bareng kamu");
     U.setText("surpriseMessage", S.message || "");
     U.setText("presentTitle", S.giftTitle || "Hadiahmu");
     U.setText("presentDesc", S.giftDescription || "");
@@ -346,9 +346,9 @@
     }
 
     function playFallback() {
-      if (cfg.fallbackMelody === false) { U.toast("Tambahkan lagu di assets/music untuk memutar musik"); return; }
+      if (cfg.fallbackMelody === false) { U.toast("Tambahin lagu di assets/music dulu biar musiknya bisa diputar"); return; }
       if (!box) box = MusicBox();
-      if (!box) { U.toast("Musik tidak didukung di browser ini"); return; }
+      if (!box) { U.toast("Browser ini belum bisa muter musik"); return; }
       box.start(); mode = "box"; playing = true; setUI();
     }
 
