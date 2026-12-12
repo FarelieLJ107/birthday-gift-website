@@ -226,7 +226,7 @@
       skip.hidden = false; replay.hidden = true; next.hidden = true;
       if (letterTyper) letterTyper.cancel();
       letterTyper = Anim.typewriter(body, blocks, {
-        speed: 7,
+        speed: 22,
         onType: function (p) {
           // keep the line being written comfortably in view
           var r = p.getBoundingClientRect(), sr = screen.getBoundingClientRect();
