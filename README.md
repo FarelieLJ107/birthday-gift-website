@@ -59,7 +59,7 @@ birthday-gift-website/
 │   ├── gifts.js          ← koleksi kado, modal isi kado, kunci gift terakhir
 │   └── main.js           ← render semua halaman, surat, kejutan, musik
 ├── assets/
-│   ├── images/           ← foto (saat ini berisi ilustrasi placeholder .svg)
+│   ├── images/           ← foto
 │   ├── music/            ← taruh lagu kamu di sini (our-song.mp3)
 │   ├── audio/            ← voice note untuk Gift 03 (birthday-message.mp3)
 │   ├── icons/            ← favicon
