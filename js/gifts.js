@@ -167,6 +167,9 @@
     setTimeout(function () {
       busy = false;
       b.classList.remove("is-opening");
+      // left the page mid-animation: keep the box wrapped, don't pop the gift up elsewhere
+      var cur = Router.current();
+      if (cur && cur.name !== "gifts") return;
       markOpened(g);
       renderGrid();
       openModal(g, document.querySelector('.gift-box[data-id="' + CSS.escape(g.id) + '"]'));

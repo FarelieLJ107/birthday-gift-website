@@ -98,7 +98,7 @@
 
   /* ---------- Lightbox ---------- */
   var Lightbox = (function () {
-    var root, img, idx = 0, opener = null, closing = false, startX = null, startY = null;
+    var root, img, idx = 0, opener = null, closing = false, closeTimer = null, startX = null, startY = null;
 
     function fill(dir) {
       var m = visible[idx];
@@ -127,6 +127,7 @@
     function open(i, from) {
       if (!visible.length) return;
       idx = i; opener = from || document.activeElement;
+      clearTimeout(closeTimer); // a close still animating must not hide this new open
       closing = false;
       root.hidden = false;
       root.classList.remove("is-closing");
@@ -144,7 +145,7 @@
       };
       if (instant || U.reducedMotion()) { finish(); return; }
       root.classList.add("is-closing");
-      setTimeout(finish, 250);
+      closeTimer = setTimeout(finish, 250);
     }
 
     function init() {

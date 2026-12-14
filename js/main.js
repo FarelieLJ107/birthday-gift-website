@@ -55,7 +55,7 @@
   /* ======================================================================
      HOME
      ====================================================================== */
-  var countdownTimer;
+  var countdownTimer, midnightTimer;
   function initHome() {
     var home = C.home || {};
     var avatar = document.getElementById("homeAvatar");
@@ -84,16 +84,26 @@
     U.setText("exploreReasonsMeta", (C.reasons || []).length + " alasan");
 
     tickCountdown(nb);
+
+    // refresh at the next local midnight: day counter, age chip, and the
+    // "today is the day" card switching back to a countdown the day after
+    var now = new Date();
+    var midnight = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+    clearTimeout(midnightTimer);
+    midnightTimer = setTimeout(initHome, midnight - now + 500);
   }
 
   function tickCountdown(nb) {
     var cd = document.getElementById("countdown");
     var todayMsg = document.getElementById("countdownToday");
     if (nb.isToday) {
+      clearInterval(countdownTimer);
       cd.hidden = true; todayMsg.hidden = false;
       U.setText("countdownLabel", "Hari ini harinya");
       return;
     }
+    cd.hidden = false; todayMsg.hidden = true;
+    U.setText("countdownLabel", "Hitung mundur ke hari spesialmu");
     var els = {};
     U.$$("[data-cd]", cd).forEach(function (el) { els[el.dataset.cd] = el; });
     function update() {
@@ -417,7 +427,7 @@
       ["F5", .75], ["F5", .25], ["E5", 1], ["C5", 1], ["D5", 1], ["C5", 3]
     ];
     var beat = 60 / 84;
-    var timer = null, nextTime = 0, i = 0, on = false;
+    var timer = null, stopTimer = null, nextTime = 0, i = 0, on = false;
 
     function pluck(freq, t, dur) {
       [1, 2, 3].forEach(function (h, k) {
@@ -447,6 +457,10 @@
       start: function () {
         if (on) return;
         on = true;
+        // cancel a fade-out still in progress from a quick pause
+        clearTimeout(stopTimer);
+        master.gain.cancelScheduledValues(ctx.currentTime);
+        master.gain.setValueAtTime(0.22, ctx.currentTime);
         if (ctx.state === "suspended") ctx.resume();
         nextTime = ctx.currentTime + 0.1;
         schedule();
@@ -455,7 +469,8 @@
       stop: function () {
         on = false; clearInterval(timer); i = 0;
         master.gain.setTargetAtTime(0.0001, ctx.currentTime, 0.08);
-        setTimeout(function () { if (!on) { ctx.suspend(); master.gain.value = 0.22; } }, 400);
+        clearTimeout(stopTimer);
+        stopTimer = setTimeout(function () { if (!on) { ctx.suspend(); master.gain.cancelScheduledValues(ctx.currentTime); master.gain.value = 0.22; } }, 400);
       }
     };
   }

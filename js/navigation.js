@@ -16,8 +16,18 @@
   var hooks = {};
   var leaveHooks = {};
   var current = null;        // { name, param, hash }
-  var stack = [];            // in-app history of hashes (for back direction)
+  var stack = [];            // in-app history of hashes, indexed like the browser history entries
+  var idx = 0;               // position of the current entry (kept in history.state.idx)
+  var pendingBack = false;   // next navigation was started by the in-app back button
   var leaveTimer;
+
+  function stateIdx() {
+    var s = history.state;
+    return s && typeof s.idx === "number" ? s.idx : null;
+  }
+  function saveIdx(hash) {
+    try { history.replaceState({ idx: idx }, "", hash); } catch (e) { /* file:// in some browsers */ }
+  }
 
   function parse(hash) {
     var h = (hash || "").replace(/^#\/?/, "");
@@ -60,10 +70,8 @@
     var prevScreen = current ? screenFor(current.name) : null;
     var sameScreen = prevScreen === next;
 
-    // direction: going "back" if the target is the previous entry in our stack
-    var back = stack.length > 1 && stack[stack.length - 2] === route.hash;
-    if (back) stack.pop(); else if (!opts.replace && stack[stack.length - 1] !== route.hash) stack.push(route.hash);
-    if (opts.replace) stack[stack.length ? stack.length - 1 : 0] = route.hash;
+    var back = !!opts.back;
+    stack[idx] = route.hash;
 
     var prevRoute = current;
     if (prevRoute && prevRoute.name !== route.name && leaveHooks[prevRoute.name]) {
@@ -135,8 +143,8 @@
       opts = opts || {};
       if (hash.charAt(0) !== "#") hash = "#" + hash;
       if (opts.replace) {
-        try { history.replaceState(null, "", hash); } catch (e) { location.replace(hash); return; }
-        show(parse(hash), { replace: true });
+        try { history.replaceState({ idx: idx }, "", hash); } catch (e) { location.replace(hash); return; }
+        show(parse(hash), { back: opts.back });
       } else if (location.hash === hash) {
         show(parse(hash));
       } else {
@@ -144,10 +152,15 @@
       }
     },
 
+    // In-app back goes one level up (detail -> gallery, any page -> home).
+    // When that page is the previous history entry we step back in history,
+    // so the browser's own back button stays in sync.
     back: function () {
-      if (stack.length > 1) { history.back(); return; }
-      var parent = current && PARENT[current.name] ? PARENT[current.name] : "home";
-      Router.go(parent, { replace: true });
+      var parent = "#" + (current && PARENT[current.name] ? PARENT[current.name] : "home");
+      if (current && current.hash === parent) return;
+      pendingBack = true;
+      if (idx > 0 && stack[idx - 1] === parent) { history.back(); return; }
+      Router.go(parent);
     },
 
     start: function () {
@@ -156,7 +169,11 @@
       if (route.name === "intro" && location.hash !== "#intro") {
         try { history.replaceState(null, "", "#intro"); } catch (e) { /* file:// in some browsers */ }
       }
-      stack = [route.hash];
+      var si = stateIdx();
+      idx = si === null ? 0 : si;
+      stack = [];
+      stack[idx] = route.hash;
+      saveIdx(route.hash);
       // only the starting screen may be visible (the intro is visible in the HTML by default)
       U.$$(".screen").forEach(function (sc) { sc.hidden = sc !== screenFor(route.name); });
       show(route, { instant: true });
@@ -164,8 +181,16 @@
       window.addEventListener("hashchange", function () {
         var r = parse(location.hash);
         if (!r.name) r = parse("#home");
-        if (current && r.hash === current.hash) return;
-        show(r);
+        if (current && r.hash === current.hash) { pendingBack = false; return; }
+        // A new entry has no index yet: it sits right after the current one.
+        // A known entry tells us whether we moved back or forward in history.
+        var si = stateIdx(), back;
+        if (si === null) { si = idx + 1; back = false; stack.length = si; } else back = si < idx;
+        idx = si;
+        saveIdx(location.hash);
+        back = back || pendingBack;
+        pendingBack = false;
+        show(r, { back: back });
       });
 
       document.addEventListener("click", function (e) {
