@@ -59,9 +59,16 @@
   function placeHidden() {
     var cfg = Q.hiddenObject || {};
     var page = PAGES[cfg.page] ? cfg.page : "reasons";
+    // never leave an old star behind (e.g. after a reset before it was found)
+    U.$$(".quest-hidden").forEach(function (el) { el.remove(); });
+    hidden.el = null;
     var screen = document.getElementById("screen-" + page);
     if (!screen || has(1)) return;
-    var host = screen.querySelector(".page-intro") || screen.querySelector(".countdown-card") || screen.querySelector(".screen__body");
+    // skip an intro that sits inside the envelope/present stage: that stage
+    // is hidden once it's opened, and the star would be gone with it
+    var intro = screen.querySelector(".page-intro");
+    if (intro && intro.closest('[id$="Stage"]')) intro = null;
+    var host = intro || screen.querySelector(".countdown-card") || screen.querySelector(".screen__body");
     if (!host) return;
     host.classList.add("quest-host");
     var icon = Icons.has(cfg.icon) ? cfg.icon : "star";
@@ -175,7 +182,9 @@
       U.$$("#questTrivia .trivia__opt").forEach(function (x) { x.disabled = true; });
       fb.textContent = q.note || ["Bener! ♡", "Pinter ✨", "Kamu hafal banget soal kita."][trivia.i % 3];
       Anim.burst(e.clientX, e.clientY, { count: 7 });
+      var round = trivia;
       setTimeout(function () {
+        if (round !== trivia) return; // the quest was reset meanwhile
         trivia.busy = false;
         trivia.i++;
         if (trivia.i >= trivia.qs.length) { award(2); }
@@ -274,7 +283,9 @@
       el.classList.toggle("is-home", piece === p);
     });
     if (solved()) {
+      var board = puzzle.order;
       setTimeout(function () {
+        if (board !== puzzle.order) return; // the quest was reset meanwhile
         if (award(3)) {
           var r = document.querySelector("#questPuzzle .puzzle").getBoundingClientRect();
           Anim.burst(r.left + r.width / 2, r.top + r.height / 2, { count: 12 });
@@ -358,7 +369,7 @@
 
     listeners.push(function (s, newToken) {
       renderProgress(newToken);
-      if (newToken === 2 || newToken === null) renderPuzzle();
+      if (newToken === 2 || newToken === 3 || newToken === null) renderPuzzle();
       if (newToken === 1 || newToken === 2 || newToken === null) renderTrivia();
       if (newToken && count() >= TOTAL) {
         setTimeout(function () { Anim.confetti({ count: 140, y: 0.3 }); U.toast(Q.completeMessage || "Misi selesai!", 3400); }, 400);
